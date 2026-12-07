@@ -1,0 +1,631 @@
+[
+ {
+  "id": "plate",
+  "request": "Plaque de fixation 120x80x10 mm avec 4 trous de 8 mm et des congés de 5 mm",
+  "status": "success",
+  "attempts": 1,
+  "intent": {
+   "name": "prismatic part",
+   "base": "box",
+   "length": 120.0,
+   "width": 80.0,
+   "height": 10.0,
+   "holes": [
+    {
+     "diameter": 8.0,
+     "count": 4,
+     "through": true
+    }
+   ],
+   "fillet_radius": 5.0
+  },
+  "checks": [
+   {
+    "name": "valid_solid",
+    "passed": true,
+    "detail": "valid=True, solids=1"
+   },
+   {
+    "name": "bounding_box",
+    "passed": true,
+    "detail": "expected 120 x 80 x 10 mm, got 120 x 80 x 10 mm"
+   },
+   {
+    "name": "holes_d8",
+    "passed": true,
+    "detail": "expected 4 hole(s) of 8 mm, found 4"
+   },
+   {
+    "name": "fillets",
+    "passed": true,
+    "detail": "expected vertical fillets R5 (8 arcs), found 8 arc(s)"
+   }
+  ],
+  "plan": [
+   {
+    "tool": "create_box",
+    "length": 120.0,
+    "width": 80.0,
+    "height": 10.0
+   },
+   {
+    "tool": "fillet_edges",
+    "radius": 5.0,
+    "edges": "vertical"
+   },
+   {
+    "tool": "add_holes",
+    "diameter": 8.0,
+    "positions": [
+     [
+      -48.0,
+      -28.0
+     ],
+     [
+      48.0,
+      -28.0
+     ],
+     [
+      -48.0,
+      28.0
+     ],
+     [
+      48.0,
+      28.0
+     ]
+    ],
+    "depth": null
+   }
+  ]
+ },
+ {
+  "id": "flange",
+  "request": "Bride de diamètre 120 mm, épaisseur 15 mm, alésage central de 50 mm et 6 trous de 10 mm",
+  "status": "success",
+  "attempts": 1,
+  "intent": {
+   "name": "cylindrical part",
+   "base": "cylinder",
+   "diameter": 120.0,
+   "height": 15.0,
+   "holes": [
+    {
+     "diameter": 10.0,
+     "count": 6,
+     "through": true
+    },
+    {
+     "diameter": 50.0,
+     "count": 1,
+     "through": true
+    }
+   ]
+  },
+  "checks": [
+   {
+    "name": "valid_solid",
+    "passed": true,
+    "detail": "valid=True, solids=1"
+   },
+   {
+    "name": "bounding_box",
+    "passed": true,
+    "detail": "expected 120 x 120 x 15 mm, got 120 x 120 x 15 mm"
+   },
+   {
+    "name": "holes_d10",
+    "passed": true,
+    "detail": "expected 6 hole(s) of 10 mm, found 6"
+   },
+   {
+    "name": "holes_d50",
+    "passed": true,
+    "detail": "expected 1 hole(s) of 50 mm, found 1"
+   },
+   {
+    "name": "volume",
+    "passed": true,
+    "detail": "expected 133125.0 mm3, got 133125.0 mm3"
+   }
+  ],
+  "plan": [
+   {
+    "tool": "create_cylinder",
+    "radius": 60.0,
+    "height": 15.0
+   },
+   {
+    "tool": "add_holes",
+    "diameter": 10.0,
+    "positions": [
+     [
+      39.0,
+      0.0
+     ],
+     [
+      19.5,
+      33.775
+     ],
+     [
+      -19.5,
+      33.775
+     ],
+     [
+      -39.0,
+      0.0
+     ],
+     [
+      -19.5,
+      -33.775
+     ],
+     [
+      19.5,
+      -33.775
+     ]
+    ],
+    "depth": null
+   },
+   {
+    "tool": "add_holes",
+    "diameter": 50.0,
+    "positions": [
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "depth": null
+   }
+  ]
+ },
+ {
+  "id": "cover",
+  "request": "Cover plate 110 x 70 x 4 mm with 4 holes of 4.5 mm and 6 mm fillets",
+  "status": "success",
+  "attempts": 1,
+  "intent": {
+   "name": "prismatic part",
+   "base": "box",
+   "length": 110.0,
+   "width": 70.0,
+   "height": 4.0,
+   "holes": [
+    {
+     "diameter": 4.5,
+     "count": 4,
+     "through": true
+    }
+   ],
+   "fillet_radius": 6.0
+  },
+  "checks": [
+   {
+    "name": "valid_solid",
+    "passed": true,
+    "detail": "valid=True, solids=1"
+   },
+   {
+    "name": "bounding_box",
+    "passed": true,
+    "detail": "expected 110 x 70 x 4 mm, got 110 x 70 x 4 mm"
+   },
+   {
+    "name": "holes_d4.5",
+    "passed": true,
+    "detail": "expected 4 hole(s) of 4.5 mm, found 4"
+   },
+   {
+    "name": "fillets",
+    "passed": true,
+    "detail": "expected vertical fillets R6 (8 arcs), found 8 arc(s)"
+   }
+  ],
+  "plan": [
+   {
+    "tool": "create_box",
+    "length": 110.0,
+    "width": 70.0,
+    "height": 4.0
+   },
+   {
+    "tool": "fillet_edges",
+    "radius": 6.0,
+    "edges": "vertical"
+   },
+   {
+    "tool": "add_holes",
+    "diameter": 4.5,
+    "positions": [
+     [
+      -46.6,
+      -26.6
+     ],
+     [
+      46.6,
+      -26.6
+     ],
+     [
+      -46.6,
+      26.6
+     ],
+     [
+      46.6,
+      26.6
+     ]
+    ],
+    "depth": null
+   }
+  ]
+ },
+ {
+  "id": "block-blind",
+  "request": "Bloc 80x50x40 mm avec 2 trous borgnes de 10 mm, profondeur 20 mm",
+  "status": "success",
+  "attempts": 1,
+  "intent": {
+   "name": "prismatic part",
+   "base": "box",
+   "length": 80.0,
+   "width": 50.0,
+   "height": 40.0,
+   "holes": [
+    {
+     "diameter": 10.0,
+     "count": 2,
+     "through": false,
+     "depth": 20.0
+    }
+   ]
+  },
+  "checks": [
+   {
+    "name": "valid_solid",
+    "passed": true,
+    "detail": "valid=True, solids=1"
+   },
+   {
+    "name": "bounding_box",
+    "passed": true,
+    "detail": "expected 80 x 50 x 40 mm, got 80 x 50 x 40 mm"
+   },
+   {
+    "name": "holes_d10",
+    "passed": true,
+    "detail": "expected 2 hole(s) of 10 mm, found 2"
+   },
+   {
+    "name": "volume",
+    "passed": true,
+    "detail": "expected 156858.4 mm3, got 156858.4 mm3"
+   }
+  ],
+  "plan": [
+   {
+    "tool": "create_box",
+    "length": 80.0,
+    "width": 50.0,
+    "height": 40.0
+   },
+   {
+    "tool": "add_holes",
+    "diameter": 10.0,
+    "positions": [
+     [
+      -25.0,
+      0.0
+     ],
+     [
+      25.0,
+      0.0
+     ]
+    ],
+    "depth": 20.0
+   }
+  ]
+ },
+ {
+  "id": "bracket",
+  "request": "Plaque 140x90x10 mm avec 4 trous de 6 mm, congés de 8 mm et chanfreins de 0.5 mm",
+  "status": "success",
+  "attempts": 1,
+  "intent": {
+   "name": "prismatic part",
+   "base": "box",
+   "length": 140.0,
+   "width": 90.0,
+   "height": 10.0,
+   "holes": [
+    {
+     "diameter": 6.0,
+     "count": 4,
+     "through": true
+    }
+   ],
+   "fillet_radius": 8.0,
+   "chamfer": 0.5
+  },
+  "checks": [
+   {
+    "name": "valid_solid",
+    "passed": true,
+    "detail": "valid=True, solids=1"
+   },
+   {
+    "name": "bounding_box",
+    "passed": true,
+    "detail": "expected 140 x 90 x 10 mm, got 140 x 90 x 10 mm"
+   },
+   {
+    "name": "holes_d6",
+    "passed": true,
+    "detail": "expected 4 hole(s) of 6 mm, found 4"
+   },
+   {
+    "name": "fillets",
+    "passed": true,
+    "detail": "expected vertical fillets R8 (8 arcs), found 8 arc(s)"
+   },
+   {
+    "name": "chamfer",
+    "passed": true,
+    "detail": "volume 124254.0 mm3 must be below 124869.0 mm3 once chamfered"
+   }
+  ],
+  "plan": [
+   {
+    "tool": "create_box",
+    "length": 140.0,
+    "width": 90.0,
+    "height": 10.0
+   },
+   {
+    "tool": "fillet_edges",
+    "radius": 8.0,
+    "edges": "vertical"
+   },
+   {
+    "tool": "add_holes",
+    "diameter": 6.0,
+    "positions": [
+     [
+      -59.2,
+      -34.2
+     ],
+     [
+      59.2,
+      -34.2
+     ],
+     [
+      -59.2,
+      34.2
+     ],
+     [
+      59.2,
+      34.2
+     ]
+    ],
+    "depth": null
+   },
+   {
+    "tool": "chamfer_edges",
+    "size": 0.5,
+    "edges": "top"
+   }
+  ]
+ },
+ {
+  "id": "washer",
+  "request": "Rondelle diamètre 24 mm, épaisseur 2 mm, trou central de 13 mm",
+  "status": "success",
+  "attempts": 1,
+  "intent": {
+   "name": "cylindrical part",
+   "base": "cylinder",
+   "diameter": 24.0,
+   "height": 2.0,
+   "holes": [
+    {
+     "diameter": 13.0,
+     "count": 1,
+     "through": true
+    }
+   ]
+  },
+  "checks": [
+   {
+    "name": "valid_solid",
+    "passed": true,
+    "detail": "valid=True, solids=1"
+   },
+   {
+    "name": "bounding_box",
+    "passed": true,
+    "detail": "expected 24 x 24 x 2 mm, got 24 x 24 x 2 mm"
+   },
+   {
+    "name": "holes_d13",
+    "passed": true,
+    "detail": "expected 1 hole(s) of 13 mm, found 1"
+   },
+   {
+    "name": "volume",
+    "passed": true,
+    "detail": "expected 639.3 mm3, got 639.3 mm3"
+   }
+  ],
+  "plan": [
+   {
+    "tool": "create_cylinder",
+    "radius": 12.0,
+    "height": 2.0
+   },
+   {
+    "tool": "add_holes",
+    "diameter": 13.0,
+    "positions": [
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "depth": null
+   }
+  ]
+ },
+ {
+  "id": "plate-8holes",
+  "request": "Plaque 240x120x10 mm avec huit trous de 8 mm",
+  "status": "success",
+  "attempts": 1,
+  "intent": {
+   "name": "prismatic part",
+   "base": "box",
+   "length": 240.0,
+   "width": 120.0,
+   "height": 10.0,
+   "holes": [
+    {
+     "diameter": 8.0,
+     "count": 8,
+     "through": true
+    }
+   ]
+  },
+  "checks": [
+   {
+    "name": "valid_solid",
+    "passed": true,
+    "detail": "valid=True, solids=1"
+   },
+   {
+    "name": "bounding_box",
+    "passed": true,
+    "detail": "expected 240 x 120 x 10 mm, got 240 x 120 x 10 mm"
+   },
+   {
+    "name": "holes_d8",
+    "passed": true,
+    "detail": "expected 8 hole(s) of 8 mm, found 8"
+   },
+   {
+    "name": "volume",
+    "passed": true,
+    "detail": "expected 283978.8 mm3, got 283978.8 mm3"
+   }
+  ],
+  "plan": [
+   {
+    "tool": "create_box",
+    "length": 240.0,
+    "width": 120.0,
+    "height": 10.0
+   },
+   {
+    "tool": "add_holes",
+    "diameter": 8.0,
+    "positions": [
+     [
+      -105.6,
+      -45.6
+     ],
+     [
+      -35.2,
+      -45.6
+     ],
+     [
+      35.19999999999999,
+      -45.6
+     ],
+     [
+      105.6,
+      -45.6
+     ],
+     [
+      -105.6,
+      45.6
+     ],
+     [
+      -35.2,
+      45.6
+     ],
+     [
+      35.19999999999999,
+      45.6
+     ],
+     [
+      105.6,
+      45.6
+     ]
+    ],
+    "depth": null
+   }
+  ]
+ },
+ {
+  "id": "support",
+  "request": "Bloc support 50x50x50 mm avec un trou central de 20 mm et des chanfreins de 2 mm",
+  "status": "success",
+  "attempts": 1,
+  "intent": {
+   "name": "prismatic part",
+   "base": "box",
+   "length": 50.0,
+   "width": 50.0,
+   "height": 50.0,
+   "holes": [
+    {
+     "diameter": 20.0,
+     "count": 1,
+     "through": true
+    }
+   ],
+   "chamfer": 2.0
+  },
+  "checks": [
+   {
+    "name": "valid_solid",
+    "passed": true,
+    "detail": "valid=True, solids=1"
+   },
+   {
+    "name": "bounding_box",
+    "passed": true,
+    "detail": "expected 50 x 50 x 50 mm, got 50 x 50 x 50 mm"
+   },
+   {
+    "name": "holes_d20",
+    "passed": true,
+    "detail": "expected 1 hole(s) of 20 mm, found 1"
+   },
+   {
+    "name": "chamfer",
+    "passed": true,
+    "detail": "volume 108768.7 mm3 must be below 109292.0 mm3 once chamfered"
+   }
+  ],
+  "plan": [
+   {
+    "tool": "create_box",
+    "length": 50.0,
+    "width": 50.0,
+    "height": 50.0
+   },
+   {
+    "tool": "add_holes",
+    "diameter": 20.0,
+    "positions": [
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "depth": null
+   },
+   {
+    "tool": "chamfer_edges",
+    "size": 2.0,
+    "edges": "top"
+   }
+  ]
+ }
+]
