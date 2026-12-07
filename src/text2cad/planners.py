@@ -90,7 +90,7 @@ class RulePlanner:
         holes: list[HoleRequirement] = []
         blind = re.search(r"(?:borgnes?|blind)[^.]*?(?:profondeur|depth|deep)\s*(?:de\s*|of\s*)?" + _NUM, t) \
             or re.search(r"(?:borgnes?|blind)[^.]*?" + _NUM + r"\s*mm\s*(?:deep|de profondeur)", t)
-        for m in re.finditer(_COUNT + r"\s+(?:trous?|holes?)\s+(?:traversants?\s+|borgnes?\s+|blind\s+|through\s+)?"
+        for m in re.finditer(_COUNT + r"\s+(?:blind\s+|through\s+)?(?:trous?|holes?)\s+(?:traversants?\s+|borgnes?\s+|blind\s+|through\s+)?"
                              r"(?:de\s+|of\s+)?(?:diametre\s*|diameter\s*)?" + _NUM, t):
             holes.append(HoleRequirement(diameter=f(m.group(2)), count=_count(m.group(1))))
         for m in re.finditer(_COUNT + r"\s+" + _NUM + r"\s*(?:mm|cm)\s+(?:through\s+|blind\s+)?holes?", t):

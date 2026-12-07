@@ -1,7 +1,7 @@
 [
  {
   "id": "plate",
-  "request": "Plaque de fixation 120x80x10 mm avec 4 trous de 8 mm et des congés de 5 mm",
+  "request": "Mounting plate 120x80x10 mm with 4 holes of 8 mm and 5 mm fillets",
   "status": "success",
   "attempts": 1,
   "intent": {
@@ -80,7 +80,7 @@
  },
  {
   "id": "flange",
-  "request": "Bride de diamètre 120 mm, épaisseur 15 mm, alésage central de 50 mm et 6 trous de 10 mm",
+  "request": "Flange of diameter 120 mm, thickness 15 mm, central bore of 50 mm and 6 holes of 10 mm",
   "status": "success",
   "attempts": 1,
   "intent": {
@@ -259,7 +259,7 @@
  },
  {
   "id": "block-blind",
-  "request": "Bloc 80x50x40 mm avec 2 trous borgnes de 10 mm, profondeur 20 mm",
+  "request": "Block 80x50x40 mm with 2 blind holes of 10 mm, depth 20 mm",
   "status": "success",
   "attempts": 1,
   "intent": {
@@ -325,7 +325,7 @@
  },
  {
   "id": "bracket",
-  "request": "Plaque 140x90x10 mm avec 4 trous de 6 mm, congés de 8 mm et chanfreins de 0.5 mm",
+  "request": "Plate 140x90x10 mm with 4 holes of 6 mm, 8 mm fillets and 0.5 mm chamfers",
   "status": "success",
   "attempts": 1,
   "intent": {
@@ -415,7 +415,7 @@
  },
  {
   "id": "washer",
-  "request": "Rondelle diamètre 24 mm, épaisseur 2 mm, trou central de 13 mm",
+  "request": "Washer diameter 24 mm, thickness 2 mm, central hole of 13 mm",
   "status": "success",
   "attempts": 1,
   "intent": {
@@ -474,7 +474,7 @@
  },
  {
   "id": "plate-8holes",
-  "request": "Plaque 240x120x10 mm avec huit trous de 8 mm",
+  "request": "Plate 240x120x10 mm with eight holes of 8 mm",
   "status": "success",
   "attempts": 1,
   "intent": {
@@ -563,7 +563,7 @@
  },
  {
   "id": "support",
-  "request": "Bloc support 50x50x50 mm avec un trou central de 20 mm et des chanfreins de 2 mm",
+  "request": "Support block 50x50x50 mm with a central hole of 20 mm and 2 mm chamfers",
   "status": "success",
   "attempts": 1,
   "intent": {
