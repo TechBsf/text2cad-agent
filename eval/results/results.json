@@ -1,0 +1,2484 @@
+[
+  {
+    "config": "baseline (rules, no faults)",
+    "runs": 20,
+    "success_rate": 1.0,
+    "first_try_success": 1.0,
+    "undetected_faults": 0,
+    "mean_attempts": 1,
+    "mean_tool_calls": 4.45,
+    "p50_ms": 34.10858900002722,
+    "p95_ms": 55.74043499996151,
+    "rows": [
+      {
+        "id": "plate-4holes-fr",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 55.74043499996151,
+        "injected": []
+      },
+      {
+        "id": "plate-4holes-en",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 39.34358499998325,
+        "injected": []
+      },
+      {
+        "id": "block-plain",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 11.92421700000068,
+        "injected": []
+      },
+      {
+        "id": "block-cm",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 16.438999000001786,
+        "injected": []
+      },
+      {
+        "id": "plate-2holes",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 17.478035999999975,
+        "injected": []
+      },
+      {
+        "id": "plate-6holes",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 39.777114000003166,
+        "injected": []
+      },
+      {
+        "id": "plate-central",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 16.45188899999539,
+        "injected": []
+      },
+      {
+        "id": "plate-mixed",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 34.10858900002722,
+        "injected": []
+      },
+      {
+        "id": "plate-fillet-chamfer",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 6,
+        "ms": 51.91493500001343,
+        "injected": []
+      },
+      {
+        "id": "block-blind",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 19.817778999993152,
+        "injected": []
+      },
+      {
+        "id": "flange-fr",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 40.78137700003026,
+        "injected": []
+      },
+      {
+        "id": "flange-en",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 36.979363000000376,
+        "injected": []
+      },
+      {
+        "id": "washer",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 17.21731399999271,
+        "injected": []
+      },
+      {
+        "id": "disc-plain",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 6.989814999997179,
+        "injected": []
+      },
+      {
+        "id": "spacer",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 16.638641000042753,
+        "injected": []
+      },
+      {
+        "id": "disc-chamfer",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 30.27521000001343,
+        "injected": []
+      },
+      {
+        "id": "plate-8holes",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 35.952670000028775,
+        "injected": []
+      },
+      {
+        "id": "cover-en",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 40.366824999978235,
+        "injected": []
+      },
+      {
+        "id": "block-thick",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 29.97171399999843,
+        "injected": []
+      },
+      {
+        "id": "flange-big",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 66.68483699996841,
+        "injected": []
+      }
+    ]
+  },
+  {
+    "config": "noisy planner, single attempt",
+    "runs": 100,
+    "success_rate": 0.56,
+    "first_try_success": 0.56,
+    "undetected_faults": 0,
+    "mean_attempts": 1,
+    "mean_tool_calls": 4.37,
+    "p50_ms": 26.534002999994755,
+    "p95_ms": 52.414314000031936,
+    "rows": [
+      {
+        "id": "plate-4holes-fr",
+        "seed": 0,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 52.414314000031936,
+        "injected": [
+          "off_by_one"
+        ]
+      },
+      {
+        "id": "plate-4holes-en",
+        "seed": 0,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 38.022472000022844,
+        "injected": [
+          "radius_for_diameter"
+        ]
+      },
+      {
+        "id": "block-plain",
+        "seed": 0,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 11.289093000016237,
+        "injected": [
+          "radius_for_diameter"
+        ]
+      },
+      {
+        "id": "block-cm",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 22.618122000039875,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-2holes",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 22.339593000026525,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-6holes",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 58.71912200001361,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-central",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 23.54976499998429,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-mixed",
+        "seed": 0,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 26.23579700002665,
+        "injected": [
+          "drop_holes"
+        ]
+      },
+      {
+        "id": "plate-fillet-chamfer",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 6,
+        "ms": 51.142123000033735,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-blind",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 18.13788599997679,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-fr",
+        "seed": 0,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 40.56855800001813,
+        "injected": [
+          "swap_axes"
+        ]
+      },
+      {
+        "id": "flange-en",
+        "seed": 0,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 42.342759999996815,
+        "injected": [
+          "swap_axes"
+        ]
+      },
+      {
+        "id": "washer",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 23.051012999985687,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-plain",
+        "seed": 0,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 14.119771999958175,
+        "injected": [
+          "drop_holes"
+        ]
+      },
+      {
+        "id": "spacer",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 23.17014600004086,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-chamfer",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 37.943798000014795,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-8holes",
+        "seed": 0,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 41.53017400000181,
+        "injected": [
+          "hole_outside"
+        ]
+      },
+      {
+        "id": "cover-en",
+        "seed": 0,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 35.039868000012575,
+        "injected": [
+          "hole_outside"
+        ]
+      },
+      {
+        "id": "block-thick",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 26.240548000032504,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-big",
+        "seed": 0,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 47.03620100002581,
+        "injected": [
+          "hole_outside"
+        ]
+      },
+      {
+        "id": "plate-4holes-fr",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 35.56635500001448,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-4holes-en",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 20.709886999952687,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-plain",
+        "seed": 1,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 7.970961000012267,
+        "injected": [
+          "drop_holes"
+        ]
+      },
+      {
+        "id": "block-cm",
+        "seed": 1,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 14.772285999981705,
+        "injected": [
+          "unit_x10"
+        ]
+      },
+      {
+        "id": "plate-2holes",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 18.054157999984,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-6holes",
+        "seed": 1,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 15.3862210000284,
+        "injected": [
+          "drop_holes"
+        ]
+      },
+      {
+        "id": "plate-central",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 14.233248999971693,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-mixed",
+        "seed": 1,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 28.61548800001401,
+        "injected": [
+          "hole_outside"
+        ]
+      },
+      {
+        "id": "plate-fillet-chamfer",
+        "seed": 1,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 6,
+        "ms": 45.33026199999313,
+        "injected": [
+          "unit_x10"
+        ]
+      },
+      {
+        "id": "block-blind",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 15.253335000011248,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-fr",
+        "seed": 1,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 14.020038000012391,
+        "injected": [
+          "drop_holes"
+        ]
+      },
+      {
+        "id": "flange-en",
+        "seed": 1,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 29.476413999987017,
+        "injected": [
+          "swap_axes"
+        ]
+      },
+      {
+        "id": "washer",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 13.394505000007939,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-plain",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 6.122171000015442,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "spacer",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 13.791650999962712,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-chamfer",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 26.534002999994755,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-8holes",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 26.814326000021538,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "cover-en",
+        "seed": 1,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 28.729180000027554,
+        "injected": [
+          "off_by_one"
+        ]
+      },
+      {
+        "id": "block-thick",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 42.76784299997871,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-big",
+        "seed": 1,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 36.637252999980774,
+        "injected": [
+          "drop_holes"
+        ]
+      },
+      {
+        "id": "plate-4holes-fr",
+        "seed": 2,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 22.11140100001785,
+        "injected": [
+          "drop_holes"
+        ]
+      },
+      {
+        "id": "plate-4holes-en",
+        "seed": 2,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 20.170844000006127,
+        "injected": [
+          "hole_outside"
+        ]
+      },
+      {
+        "id": "block-plain",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 6.840734999968845,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-cm",
+        "seed": 2,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 16.449714000032145,
+        "injected": [
+          "off_by_one"
+        ]
+      },
+      {
+        "id": "plate-2holes",
+        "seed": 2,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 7.887874000005013,
+        "injected": [
+          "drop_holes"
+        ]
+      },
+      {
+        "id": "plate-6holes",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 49.65967900000123,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-central",
+        "seed": 2,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 36.48040799998853,
+        "injected": [
+          "off_by_one"
+        ]
+      },
+      {
+        "id": "plate-mixed",
+        "seed": 2,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 46.09166500000583,
+        "injected": [
+          "radius_for_diameter"
+        ]
+      },
+      {
+        "id": "plate-fillet-chamfer",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 6,
+        "ms": 59.508394999966185,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-blind",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 25.816985999995268,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-fr",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 54.97102999999015,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-en",
+        "seed": 2,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 48.40378500000497,
+        "injected": [
+          "unit_x10"
+        ]
+      },
+      {
+        "id": "washer",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 21.333149999975376,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-plain",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 9.501229000022704,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "spacer",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 22.792032000040763,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-chamfer",
+        "seed": 2,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 38.25337699998954,
+        "injected": [
+          "unit_x10"
+        ]
+      },
+      {
+        "id": "plate-8holes",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 35.81782000003386,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "cover-en",
+        "seed": 2,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 29.32103900002403,
+        "injected": [
+          "swap_axes"
+        ]
+      },
+      {
+        "id": "block-thick",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 40.203488999964065,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-big",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 57.10283700000218,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-4holes-fr",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 48.039182000024994,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-4holes-en",
+        "seed": 3,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 17.085355000006075,
+        "injected": [
+          "swap_axes"
+        ]
+      },
+      {
+        "id": "block-plain",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 9.577605000004041,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-cm",
+        "seed": 3,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 26.53302999999596,
+        "injected": [
+          "off_by_one"
+        ]
+      },
+      {
+        "id": "plate-2holes",
+        "seed": 3,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 18.212964000042575,
+        "injected": [
+          "hole_outside"
+        ]
+      },
+      {
+        "id": "plate-6holes",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 41.13086000000976,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-central",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 15.841524999984813,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-mixed",
+        "seed": 3,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 42.682161000016094,
+        "injected": [
+          "off_by_one"
+        ]
+      },
+      {
+        "id": "plate-fillet-chamfer",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 6,
+        "ms": 51.974358999984815,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-blind",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 18.231218999972043,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-fr",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 43.67117900000039,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-en",
+        "seed": 3,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 34.80803200000082,
+        "injected": [
+          "hole_outside"
+        ]
+      },
+      {
+        "id": "washer",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 19.44334299997763,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-plain",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 11.050364000027457,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "spacer",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 18.975502999978744,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-chamfer",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 39.26268100002517,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-8holes",
+        "seed": 3,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 31.750270999964414,
+        "injected": [
+          "swap_axes"
+        ]
+      },
+      {
+        "id": "cover-en",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 40.86193099999491,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-thick",
+        "seed": 3,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 40.40652899999486,
+        "injected": [
+          "radius_for_diameter"
+        ]
+      },
+      {
+        "id": "flange-big",
+        "seed": 3,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 15.82522199998948,
+        "injected": [
+          "drop_holes"
+        ]
+      },
+      {
+        "id": "plate-4holes-fr",
+        "seed": 4,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 26.439825000011297,
+        "injected": [
+          "swap_axes"
+        ]
+      },
+      {
+        "id": "plate-4holes-en",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 48.46558899998854,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-plain",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 9.464839000031589,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-cm",
+        "seed": 4,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 15.830610999955752,
+        "injected": [
+          "swap_axes"
+        ]
+      },
+      {
+        "id": "plate-2holes",
+        "seed": 4,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 6.8259390000093845,
+        "injected": [
+          "drop_holes"
+        ]
+      },
+      {
+        "id": "plate-6holes",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 41.95879899998545,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-central",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 14.888308000024608,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-mixed",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 33.143248999977004,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-fillet-chamfer",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 6,
+        "ms": 52.49942799997598,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-blind",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 17.805035999970187,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-fr",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 39.637515999970674,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-en",
+        "seed": 4,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 40.59237399997073,
+        "injected": [
+          "swap_axes"
+        ]
+      },
+      {
+        "id": "washer",
+        "seed": 4,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 22.376234999967437,
+        "injected": [
+          "unit_x10"
+        ]
+      },
+      {
+        "id": "disc-plain",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 10.334478999993735,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "spacer",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 23.300680000033935,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-chamfer",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 30.137914999954774,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-8holes",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 34.485484000015276,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "cover-en",
+        "seed": 4,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 36.59134299999778,
+        "injected": [
+          "hole_outside"
+        ]
+      },
+      {
+        "id": "block-thick",
+        "seed": 4,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 26.363849999995637,
+        "injected": [
+          "unit_x10"
+        ]
+      },
+      {
+        "id": "flange-big",
+        "seed": 4,
+        "ok": false,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 46.44641599998067,
+        "injected": [
+          "swap_axes"
+        ]
+      }
+    ]
+  },
+  {
+    "config": "noisy planner + verify/self-correct (max 3)",
+    "runs": 100,
+    "success_rate": 0.94,
+    "first_try_success": 0.56,
+    "undetected_faults": 1,
+    "mean_attempts": 1.63,
+    "mean_tool_calls": 7.21,
+    "p50_ms": 44.63929600001393,
+    "p95_ms": 117.86473300003308,
+    "rows": [
+      {
+        "id": "plate-4holes-fr",
+        "seed": 0,
+        "ok": true,
+        "attempts": 3,
+        "tool_calls": 15,
+        "ms": 120.12428799999952,
+        "injected": [
+          "off_by_one",
+          "off_by_one",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-4holes-en",
+        "seed": 0,
+        "ok": true,
+        "attempts": 3,
+        "tool_calls": 12,
+        "ms": 74.73263700001098,
+        "injected": [
+          "radius_for_diameter",
+          "off_by_one",
+          "none"
+        ]
+      },
+      {
+        "id": "block-plain",
+        "seed": 0,
+        "ok": true,
+        "attempts": 3,
+        "tool_calls": 9,
+        "ms": 24.304955999980393,
+        "injected": [
+          "radius_for_diameter",
+          "drop_holes",
+          "none"
+        ]
+      },
+      {
+        "id": "block-cm",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 17.63582099999894,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-2holes",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 21.87434000001076,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-6holes",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 53.41556299998729,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-central",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 19.74411800000553,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-mixed",
+        "seed": 0,
+        "ok": true,
+        "attempts": 3,
+        "tool_calls": 14,
+        "ms": 81.75712899998189,
+        "injected": [
+          "drop_holes",
+          "swap_axes",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-fillet-chamfer",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 6,
+        "ms": 53.74458199997889,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-blind",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 23.367836999966585,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-fr",
+        "seed": 0,
+        "ok": false,
+        "attempts": 3,
+        "tool_calls": 14,
+        "ms": 133.02142800000638,
+        "injected": [
+          "swap_axes",
+          "hole_outside",
+          "drop_holes"
+        ]
+      },
+      {
+        "id": "flange-en",
+        "seed": 0,
+        "ok": true,
+        "attempts": 3,
+        "tool_calls": 14,
+        "ms": 99.28737799998544,
+        "injected": [
+          "swap_axes",
+          "drop_holes",
+          "none"
+        ]
+      },
+      {
+        "id": "washer",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 16.842994000001,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-plain",
+        "seed": 0,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 6,
+        "ms": 13.603892999981326,
+        "injected": [
+          "drop_holes",
+          "none"
+        ]
+      },
+      {
+        "id": "spacer",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 14.0006029999995,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-chamfer",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 28.745296000010967,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-8holes",
+        "seed": 0,
+        "ok": true,
+        "attempts": 3,
+        "tool_calls": 12,
+        "ms": 87.59853100002601,
+        "injected": [
+          "hole_outside",
+          "off_by_one",
+          "none"
+        ]
+      },
+      {
+        "id": "cover-en",
+        "seed": 0,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 10,
+        "ms": 66.93756499998926,
+        "injected": [
+          "hole_outside",
+          "none"
+        ]
+      },
+      {
+        "id": "block-thick",
+        "seed": 0,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 27.765569999985473,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-big",
+        "seed": 0,
+        "ok": true,
+        "attempts": 3,
+        "tool_calls": 15,
+        "ms": 175.01832100003867,
+        "injected": [
+          "hole_outside",
+          "radius_for_diameter",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-4holes-fr",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 61.43761399999903,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-4holes-en",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 35.81164100000933,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-plain",
+        "seed": 1,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 6,
+        "ms": 18.821733999971002,
+        "injected": [
+          "drop_holes",
+          "none"
+        ]
+      },
+      {
+        "id": "block-cm",
+        "seed": 1,
+        "ok": true,
+        "attempts": 3,
+        "tool_calls": 12,
+        "ms": 60.484311999971396,
+        "injected": [
+          "unit_x10",
+          "swap_axes",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-2holes",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 29.881390000014107,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-6holes",
+        "seed": 1,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 9,
+        "ms": 105.2222229999984,
+        "injected": [
+          "drop_holes",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-central",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 34.21791400000984,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-mixed",
+        "seed": 1,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 10,
+        "ms": 127.21861199997875,
+        "injected": [
+          "hole_outside",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-fillet-chamfer",
+        "seed": 1,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 12,
+        "ms": 186.45183500001394,
+        "injected": [
+          "unit_x10",
+          "none"
+        ]
+      },
+      {
+        "id": "block-blind",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 34.16020899999239,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-fr",
+        "seed": 1,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 9,
+        "ms": 94.88251099998024,
+        "injected": [
+          "drop_holes",
+          "none"
+        ]
+      },
+      {
+        "id": "flange-en",
+        "seed": 1,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 10,
+        "ms": 94.76455600002964,
+        "injected": [
+          "swap_axes",
+          "none"
+        ]
+      },
+      {
+        "id": "washer",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 16.588200999990477,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-plain",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 6.899400999998306,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "spacer",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 17.266871999993327,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-chamfer",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 47.33211099994605,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-8holes",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 47.60475999995606,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "cover-en",
+        "seed": 1,
+        "ok": true,
+        "attempts": 3,
+        "tool_calls": 15,
+        "ms": 114.23804100002144,
+        "injected": [
+          "off_by_one",
+          "radius_for_diameter",
+          "none"
+        ]
+      },
+      {
+        "id": "block-thick",
+        "seed": 1,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 33.868571000027714,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-big",
+        "seed": 1,
+        "ok": false,
+        "attempts": 3,
+        "tool_calls": 13,
+        "ms": 97.22322999999733,
+        "injected": [
+          "drop_holes",
+          "radius_for_diameter",
+          "drop_holes"
+        ]
+      },
+      {
+        "id": "plate-4holes-fr",
+        "seed": 2,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 9,
+        "ms": 56.22259900002291,
+        "injected": [
+          "drop_holes",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-4holes-en",
+        "seed": 2,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 8,
+        "ms": 47.64790299998367,
+        "injected": [
+          "hole_outside",
+          "none"
+        ]
+      },
+      {
+        "id": "block-plain",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 9.413332000008268,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-cm",
+        "seed": 2,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 8,
+        "ms": 38.440739000009216,
+        "injected": [
+          "off_by_one",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-2holes",
+        "seed": 2,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 7,
+        "ms": 44.63929600001393,
+        "injected": [
+          "drop_holes",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-6holes",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 49.520845000017744,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-central",
+        "seed": 2,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 8,
+        "ms": 53.19401500003096,
+        "injected": [
+          "off_by_one",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-mixed",
+        "seed": 2,
+        "ok": true,
+        "attempts": 3,
+        "tool_calls": 15,
+        "ms": 110.04930699999704,
+        "injected": [
+          "radius_for_diameter",
+          "radius_for_diameter",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-fillet-chamfer",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 6,
+        "ms": 50.11008799999672,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-blind",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 18.59539100001939,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-fr",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 38.45163600004753,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-en",
+        "seed": 2,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 10,
+        "ms": 65.71818300000132,
+        "injected": [
+          "unit_x10",
+          "none"
+        ]
+      },
+      {
+        "id": "washer",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 15.490967000005185,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-plain",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 8.451688000036484,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "spacer",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 17.278689000022496,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-chamfer",
+        "seed": 2,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 10,
+        "ms": 62.286932000006345,
+        "injected": [
+          "unit_x10",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-8holes",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 34.91306400002259,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "cover-en",
+        "seed": 2,
+        "ok": false,
+        "attempts": 3,
+        "tool_calls": 15,
+        "ms": 90.18132799997147,
+        "injected": [
+          "swap_axes",
+          "off_by_one",
+          "off_by_one"
+        ]
+      },
+      {
+        "id": "block-thick",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 30.83820099999457,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-big",
+        "seed": 2,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 46.84576699997933,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-4holes-fr",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 42.32973199998469,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-4holes-en",
+        "seed": 3,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 8,
+        "ms": 45.66832199998316,
+        "injected": [
+          "swap_axes",
+          "none"
+        ]
+      },
+      {
+        "id": "block-plain",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 10.366085999976349,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-cm",
+        "seed": 3,
+        "ok": false,
+        "attempts": 3,
+        "tool_calls": 12,
+        "ms": 59.60471199995254,
+        "injected": [
+          "off_by_one",
+          "radius_for_diameter",
+          "off_by_one"
+        ]
+      },
+      {
+        "id": "plate-2holes",
+        "seed": 3,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 8,
+        "ms": 37.42189199999757,
+        "injected": [
+          "hole_outside",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-6holes",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 54.192850000049475,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-central",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 18.763368000008995,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-mixed",
+        "seed": 3,
+        "ok": true,
+        "attempts": 3,
+        "tool_calls": 14,
+        "ms": 103.93887800000812,
+        "injected": [
+          "off_by_one",
+          "drop_holes",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-fillet-chamfer",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 6,
+        "ms": 60.81454799999619,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-blind",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 18.61813200002871,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-fr",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 52.806126000007225,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-en",
+        "seed": 3,
+        "ok": true,
+        "attempts": 3,
+        "tool_calls": 15,
+        "ms": 92.98519899999746,
+        "injected": [
+          "hole_outside",
+          "radius_for_diameter",
+          "none"
+        ]
+      },
+      {
+        "id": "washer",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 16.521978000014315,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-plain",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 8.62316899997495,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "spacer",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 15.986467000004723,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-chamfer",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 27.984705000051235,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-8holes",
+        "seed": 3,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 8,
+        "ms": 58.916872999986936,
+        "injected": [
+          "swap_axes",
+          "none"
+        ]
+      },
+      {
+        "id": "cover-en",
+        "seed": 3,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 35.845003000019915,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-thick",
+        "seed": 3,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 10,
+        "ms": 59.797161999995296,
+        "injected": [
+          "radius_for_diameter",
+          "none"
+        ]
+      },
+      {
+        "id": "flange-big",
+        "seed": 3,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 9,
+        "ms": 62.081973000033486,
+        "injected": [
+          "drop_holes",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-4holes-fr",
+        "seed": 4,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 10,
+        "ms": 73.46564100004116,
+        "injected": [
+          "swap_axes",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-4holes-en",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 26.6388480000046,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-plain",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 9.252130999982455,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-cm",
+        "seed": 4,
+        "ok": true,
+        "attempts": 3,
+        "tool_calls": 12,
+        "ms": 55.39372800001274,
+        "injected": [
+          "swap_axes",
+          "swap_axes",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-2holes",
+        "seed": 4,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 7,
+        "ms": 32.5475919999576,
+        "injected": [
+          "drop_holes",
+          "none"
+        ]
+      },
+      {
+        "id": "plate-6holes",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 50.29926700001397,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-central",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 23.666937000029975,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-mixed",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 40.872236999973666,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-fillet-chamfer",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 6,
+        "ms": 56.20678000002499,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "block-blind",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 16.82447799998954,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-fr",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 36.67054999999664,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "flange-en",
+        "seed": 4,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 10,
+        "ms": 79.77026200001092,
+        "injected": [
+          "swap_axes",
+          "none"
+        ]
+      },
+      {
+        "id": "washer",
+        "seed": 4,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 8,
+        "ms": 36.84386400004769,
+        "injected": [
+          "unit_x10",
+          "off_by_one"
+        ]
+      },
+      {
+        "id": "disc-plain",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 3,
+        "ms": 8.532451000007768,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "spacer",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 21.946387000014056,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "disc-chamfer",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 5,
+        "ms": 35.285517000033906,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "plate-8holes",
+        "seed": 4,
+        "ok": true,
+        "attempts": 1,
+        "tool_calls": 4,
+        "ms": 33.41938900001651,
+        "injected": [
+          "none"
+        ]
+      },
+      {
+        "id": "cover-en",
+        "seed": 4,
+        "ok": false,
+        "attempts": 3,
+        "tool_calls": 15,
+        "ms": 114.60977100000491,
+        "injected": [
+          "hole_outside",
+          "swap_axes",
+          "off_by_one"
+        ]
+      },
+      {
+        "id": "block-thick",
+        "seed": 4,
+        "ok": true,
+        "attempts": 2,
+        "tool_calls": 10,
+        "ms": 58.26552299998866,
+        "injected": [
+          "unit_x10",
+          "none"
+        ]
+      },
+      {
+        "id": "flange-big",
+        "seed": 4,
+        "ok": false,
+        "attempts": 3,
+        "tool_calls": 14,
+        "ms": 117.86473300003308,
+        "injected": [
+          "swap_axes",
+          "swap_axes",
+          "drop_holes"
+        ]
+      }
+    ]
+  }
+]

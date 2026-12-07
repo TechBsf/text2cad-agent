@@ -1,0 +1,20 @@
+{"id": "plate-4holes-fr", "request": "Plaque de fixation 120x80x10 mm avec 4 trous de 8 mm et des congés de 5 mm"}
+{"id": "plate-4holes-en", "request": "Mounting plate 150 x 100 x 12 mm with four 10 mm holes"}
+{"id": "block-plain", "request": "Bloc 60x40x30 mm"}
+{"id": "block-cm", "request": "Bloc de 6 x 4 x 2 cm avec un trou central de 1 cm"}
+{"id": "plate-2holes", "request": "Patte 90x30x6 mm avec 2 trous de 6.5 mm"}
+{"id": "plate-6holes", "request": "Plaque 200x100x8 mm avec 6 trous de 9 mm et des chanfreins de 1 mm"}
+{"id": "plate-central", "request": "Plate 100x100x15 mm with a central hole of 30 mm"}
+{"id": "plate-mixed", "request": "Plaque 160x120x12 mm avec un trou central de 40 mm et 4 trous de 8 mm"}
+{"id": "plate-fillet-chamfer", "request": "Plaque 140x90x10 mm avec 4 trous de 6 mm, congés de 8 mm et chanfreins de 0.5 mm"}
+{"id": "block-blind", "request": "Bloc 80x50x40 mm avec 2 trous borgnes de 10 mm, profondeur 20 mm"}
+{"id": "flange-fr", "request": "Bride cylindrique de diamètre 120 mm, épaisseur 15 mm, avec un alésage central de 50 mm et 6 trous de 10 mm"}
+{"id": "flange-en", "request": "Flange, diameter 100 mm, thickness 12 mm, with a central hole of 30 mm and 4 holes of 8 mm"}
+{"id": "washer", "request": "Rondelle diamètre 24 mm, épaisseur 2 mm, trou central de 13 mm"}
+{"id": "disc-plain", "request": "Disque de diamètre 80 mm et d'épaisseur 5 mm"}
+{"id": "spacer", "request": "Entretoise cylindrique, diamètre 20 mm, longueur 35 mm, avec un trou central de 8.5 mm"}
+{"id": "disc-chamfer", "request": "Disc diameter 60 mm, thickness 10 mm, 3 holes of 5 mm and 1 mm chamfers"}
+{"id": "plate-8holes", "request": "Plaque 240x120x10 mm avec huit trous de 8 mm"}
+{"id": "cover-en", "request": "Cover plate 110 x 70 x 4 mm with 4 holes of 4.5 mm and 6 mm fillets"}
+{"id": "block-thick", "request": "Bloc support 50x50x50 mm avec un trou central de 20 mm et des chanfreins de 2 mm"}
+{"id": "flange-big", "request": "Bride de diamètre 200 mm, épaisseur 20 mm, alésage central de 80 mm et 8 trous de 14 mm"}
