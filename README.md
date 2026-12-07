@@ -1,3 +1,18 @@
+<p align="center">
+  <img src="docs/logo.svg" width="560" alt="text2cad-agent logo">
+</p>
+
+<p align="center">
+  <a href="https://github.com/TechBsf/text2cad-agent/actions/workflows/ci.yml"><img src="https://github.com/TechBsf/text2cad-agent/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <img src="https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python 3.11+">
+  <img src="https://img.shields.io/badge/LangGraph-agent-1C3C3C?logo=langchain&logoColor=white" alt="LangGraph">
+  <img src="https://img.shields.io/badge/MCP-tool%20server-6E56CF?logo=modelcontextprotocol&logoColor=white" alt="MCP">
+  <img src="https://img.shields.io/badge/CadQuery-OpenCascade-F59E0B?logo=freecad&logoColor=white" alt="CadQuery">
+  <img src="https://img.shields.io/badge/Pydantic-structured%20outputs-E92063?logo=pydantic&logoColor=white" alt="Pydantic">
+  <img src="https://img.shields.io/badge/tests-18%20passed-2EA44F?logo=pytest&logoColor=white" alt="Tests">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license"></a>
+</p>
+
 # text2cad-agent
 
 **A LangGraph agent that turns a design request written in French or English into a verified 3D CAD part (STEP / STL / SVG).**
