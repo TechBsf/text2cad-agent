@@ -20,5 +20,3 @@ failed checks are fed back and the agent re-plans.
   [`docs/gallery/`](https://github.com/TechBsf/text2cad-agent/tree/main/docs/gallery) on GitHub.
 
 Source, tests, benchmark and evaluation: [github.com/TechBsf/text2cad-agent](https://github.com/TechBsf/text2cad-agent)
-
-This Space is published automatically from the `space/` folder of the GitHub repository.
