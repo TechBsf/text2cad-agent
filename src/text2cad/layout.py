@@ -6,8 +6,8 @@ import math
 from .schema import AddHoles, CadPlan, ChamferEdges, CreateBox, CreateCylinder, DesignIntent, FilletEdges
 
 
-def _box_positions(n: int, length: float, width: float, d: float) -> list[tuple[float, float]]:
-    m = max(1.5 * d, 0.12 * min(length, width))
+def _box_positions(n: int, length: float, width: float, d: float, margin: float = 1.0) -> list[tuple[float, float]]:
+    m = margin * max(1.5 * d, 0.12 * min(length, width))
     x, y = length / 2 - m, width / 2 - m
     if n == 1:
         return [(0.0, 0.0)]
@@ -26,7 +26,9 @@ def _circle_positions(n: int, radius: float) -> list[tuple[float, float]]:
             for i in range(n)]
 
 
-def plan_from_intent(intent: DesignIntent) -> CadPlan:
+def plan_from_intent(intent: DesignIntent, margin: float = 1.0, bolt_circle: float = 0.65) -> CadPlan:
+    """Default layout. `margin` scales the hole-to-edge margin on boxes, `bolt_circle` is the bolt-circle
+    radius as a fraction of the outer radius on cylinders."""
     steps: list = []
     if intent.base == "box":
         steps.append(CreateBox(length=intent.length, width=intent.width, height=intent.height))
@@ -43,9 +45,9 @@ def plan_from_intent(intent: DesignIntent) -> CadPlan:
         if h.count == 1 and not centre_used:
             pts, centre_used = [(0.0, 0.0)], True
         elif intent.base == "box":
-            pts = _box_positions(h.count, intent.length, intent.width, h.diameter)
+            pts = _box_positions(h.count, intent.length, intent.width, h.diameter, margin)
         else:
-            pts = _circle_positions(h.count, 0.65 * intent.diameter / 2)
+            pts = _circle_positions(h.count, bolt_circle * intent.diameter / 2)
         steps.append(AddHoles(diameter=h.diameter, positions=pts, depth=depth))
 
     if intent.chamfer:

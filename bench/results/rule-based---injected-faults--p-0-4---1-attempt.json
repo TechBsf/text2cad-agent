@@ -1,0 +1,3100 @@
+{
+  "config": "rule-based + injected faults (p=0.4), 1 attempt",
+  "runs": 150,
+  "solved": 0.4266666666666667,
+  "pass_at_1": 0.4066666666666667,
+  "silent_fail": 0.09333333333333334,
+  "flagged_fail": 0.48,
+  "mean_reward": 0.6986666666666667,
+  "mean_attempts_when_solved": 1,
+  "by_tier": {
+    "basic": 0.5777777777777777,
+    "standard": 0.5333333333333333,
+    "hard": 0.08333333333333333,
+    "out_of_scope": 0.3333333333333333
+  },
+  "outcomes": {
+    "flagged_fail": 72,
+    "pass": 61,
+    "silent_fail": 10,
+    "false_accept": 4,
+    "correct_reject": 3
+  },
+  "causes": {
+    "planning": 52,
+    "understanding": 31,
+    "execution": 1
+  },
+  "rows": [
+    {
+      "id": "b01",
+      "tier": "basic",
+      "tags": [
+        "box"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.333,
+      "failed_checks": [
+        "bounding_box",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 8.2,
+      "tool_calls": 3
+    },
+    {
+      "id": "b02",
+      "tier": "basic",
+      "tags": [
+        "box"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 7.4,
+      "tool_calls": 3
+    },
+    {
+      "id": "b03",
+      "tier": "basic",
+      "tags": [
+        "box"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.333,
+      "failed_checks": [
+        "bounding_box",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 8.3,
+      "tool_calls": 3
+    },
+    {
+      "id": "b04",
+      "tier": "basic",
+      "tags": [
+        "cylinder"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 8.7,
+      "tool_calls": 3
+    },
+    {
+      "id": "b05",
+      "tier": "basic",
+      "tags": [
+        "cylinder"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 8.9,
+      "tool_calls": 3
+    },
+    {
+      "id": "b06",
+      "tier": "basic",
+      "tags": [
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 26.5,
+      "tool_calls": 4
+    },
+    {
+      "id": "b07",
+      "tier": "basic",
+      "tags": [
+        "holes",
+        "number_words"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "holes_d10",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 27.4,
+      "tool_calls": 4
+    },
+    {
+      "id": "b08",
+      "tier": "basic",
+      "tags": [
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 23.2,
+      "tool_calls": 4
+    },
+    {
+      "id": "b09",
+      "tier": "basic",
+      "tags": [
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 20.6,
+      "tool_calls": 4
+    },
+    {
+      "id": "b10",
+      "tier": "basic",
+      "tags": [
+        "cylinder",
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 18.5,
+      "tool_calls": 4
+    },
+    {
+      "id": "b11",
+      "tier": "basic",
+      "tags": [
+        "cylinder",
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 19.0,
+      "tool_calls": 4
+    },
+    {
+      "id": "b12",
+      "tier": "basic",
+      "tags": [
+        "chamfer"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 20.3,
+      "tool_calls": 4
+    },
+    {
+      "id": "b13",
+      "tier": "basic",
+      "tags": [
+        "fillet"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 22.7,
+      "tool_calls": 4
+    },
+    {
+      "id": "b14",
+      "tier": "basic",
+      "tags": [
+        "cylinder",
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 19.1,
+      "tool_calls": 4
+    },
+    {
+      "id": "b15",
+      "tier": "basic",
+      "tags": [
+        "cylinder",
+        "holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "holes_d6.6",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 17.1,
+      "tool_calls": 4
+    },
+    {
+      "id": "s01",
+      "tier": "standard",
+      "tags": [
+        "units_cm",
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 19.3,
+      "tool_calls": 4
+    },
+    {
+      "id": "s02",
+      "tier": "standard",
+      "tags": [
+        "units_cm",
+        "holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.8,
+      "failed_checks": [
+        "holes_d8"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 19.9,
+      "tool_calls": 4
+    },
+    {
+      "id": "s03",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "chamfer"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 50.0,
+      "tool_calls": 5
+    },
+    {
+      "id": "s04",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "two_hole_sizes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.667,
+      "failed_checks": [
+        "holes_d40",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 28.8,
+      "tool_calls": 4
+    },
+    {
+      "id": "s05",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "fillet",
+        "chamfer"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 53.2,
+      "tool_calls": 6
+    },
+    {
+      "id": "s06",
+      "tier": "standard",
+      "tags": [
+        "blind_holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 16.1,
+      "tool_calls": 4
+    },
+    {
+      "id": "s07",
+      "tier": "standard",
+      "tags": [
+        "blind_holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.8,
+      "failed_checks": [
+        "holes_d8"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 18.5,
+      "tool_calls": 4
+    },
+    {
+      "id": "s08",
+      "tier": "standard",
+      "tags": [
+        "cylinder",
+        "bolt_circle",
+        "two_hole_sizes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.667,
+      "failed_checks": [
+        "bounding_box",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 44.3,
+      "tool_calls": 5
+    },
+    {
+      "id": "s09",
+      "tier": "standard",
+      "tags": [
+        "cylinder",
+        "bolt_circle",
+        "two_hole_sizes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.667,
+      "failed_checks": [
+        "bounding_box",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 40.4,
+      "tool_calls": 5
+    },
+    {
+      "id": "s10",
+      "tier": "standard",
+      "tags": [
+        "cylinder",
+        "bolt_circle",
+        "two_hole_sizes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.667,
+      "failed_checks": [
+        "holes_d14",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 52.0,
+      "tool_calls": 5
+    },
+    {
+      "id": "s11",
+      "tier": "standard",
+      "tags": [
+        "cylinder",
+        "bolt_circle",
+        "chamfer"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 36.0,
+      "tool_calls": 5
+    },
+    {
+      "id": "s12",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "number_words"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.8,
+      "failed_checks": [
+        "holes_d8"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 39.2,
+      "tool_calls": 4
+    },
+    {
+      "id": "s13",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "fillet"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.8,
+      "failed_checks": [
+        "holes_d4.5"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 42.5,
+      "tool_calls": 5
+    },
+    {
+      "id": "s14",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "chamfer"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 33.8,
+      "tool_calls": 5
+    },
+    {
+      "id": "s15",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "two_hole_sizes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 36.8,
+      "tool_calls": 5
+    },
+    {
+      "id": "s16",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "number_words",
+        "chamfer"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 41.1,
+      "tool_calls": 5
+    },
+    {
+      "id": "s17",
+      "tier": "standard",
+      "tags": [
+        "cylinder",
+        "bolt_circle"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 29.0,
+      "tool_calls": 4
+    },
+    {
+      "id": "s18",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "fillet",
+        "decimal_comma"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 53.6,
+      "tool_calls": 5
+    },
+    {
+      "id": "s19",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "chamfer"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 36.9,
+      "tool_calls": 5
+    },
+    {
+      "id": "s20",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "two_hole_sizes",
+        "fillet"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 67.4,
+      "tool_calls": 6
+    },
+    {
+      "id": "h01",
+      "tier": "hard",
+      "tags": [
+        "radius_wording",
+        "cylinder"
+      ],
+      "status": "error",
+      "attempts": 0,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": "understanding",
+      "error": "ValueError: could not read diameter and height in: 'Disque de rayon 40 mm, épaisseur 5 mm'",
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 1.4,
+      "tool_calls": 0
+    },
+    {
+      "id": "h02",
+      "tier": "hard",
+      "tags": [
+        "units_inch",
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 0.4,
+      "failed_checks": [
+        "bounding_box",
+        "holes_d6.35",
+        "volume"
+      ],
+      "intent_diff": [
+        "length",
+        "width",
+        "height",
+        "holes"
+      ],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "silent_fail",
+      "seed": 0,
+      "ms": 11.5,
+      "tool_calls": 3
+    },
+    {
+      "id": "h03",
+      "tier": "hard",
+      "tags": [
+        "free_wording",
+        "holes"
+      ],
+      "status": "error",
+      "attempts": 0,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": "understanding",
+      "error": "ValueError: could not read L x W x H in: 'Plate 120 by 80 mm, 10 mm thick, with 4 holes of 8 mm'",
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 0.9,
+      "tool_calls": 0
+    },
+    {
+      "id": "h04",
+      "tier": "hard",
+      "tags": [
+        "free_wording",
+        "units_cm",
+        "diameter_symbol"
+      ],
+      "status": "error",
+      "attempts": 0,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": "understanding",
+      "error": "ValueError: could not read L x W x H in: 'Plaque de 12 cm sur 8 cm, épaisseur 10 mm, avec 4 trous Ø8'",
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 0.8,
+      "tool_calls": 0
+    },
+    {
+      "id": "h05",
+      "tier": "hard",
+      "tags": [
+        "tight_layout",
+        "holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "holes_d12",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 11.6,
+      "tool_calls": 3
+    },
+    {
+      "id": "h06",
+      "tier": "hard",
+      "tags": [
+        "tight_layout",
+        "bolt_circle",
+        "two_hole_sizes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.833,
+      "failed_checks": [
+        "wall_thickness"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 44.3,
+      "tool_calls": 5
+    },
+    {
+      "id": "h07",
+      "tier": "hard",
+      "tags": [
+        "number_words",
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "holes_d5",
+        "volume"
+      ],
+      "intent_diff": [
+        "holes"
+      ],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "silent_fail",
+      "seed": 0,
+      "ms": 11.7,
+      "tool_calls": 3
+    },
+    {
+      "id": "h08",
+      "tier": "hard",
+      "tags": [
+        "blind_holes",
+        "free_wording"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 0.8,
+      "failed_checks": [
+        "volume"
+      ],
+      "intent_diff": [
+        "holes"
+      ],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "silent_fail",
+      "seed": 0,
+      "ms": 32.5,
+      "tool_calls": 4
+    },
+    {
+      "id": "h09",
+      "tier": "hard",
+      "tags": [
+        "fillet",
+        "free_wording",
+        "number_words"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 0.8,
+      "failed_checks": [
+        "fillets"
+      ],
+      "intent_diff": [
+        "fillet_radius"
+      ],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "silent_fail",
+      "seed": 0,
+      "ms": 25.6,
+      "tool_calls": 4
+    },
+    {
+      "id": "h10",
+      "tier": "hard",
+      "tags": [
+        "thread_designation",
+        "decimal_comma"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "holes_d8.5",
+        "volume"
+      ],
+      "intent_diff": [
+        "holes"
+      ],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "silent_fail",
+      "seed": 0,
+      "ms": 9.0,
+      "tool_calls": 3
+    },
+    {
+      "id": "h11",
+      "tier": "hard",
+      "tags": [
+        "free_wording",
+        "cylinder",
+        "two_hole_sizes"
+      ],
+      "status": "error",
+      "attempts": 0,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": "understanding",
+      "error": "ValueError: could not read diameter and height in: 'Disc, OD 90 mm, 10 mm thick, central bore 40 mm, 5 holes of 6 mm'",
+      "outcome": "flagged_fail",
+      "seed": 0,
+      "ms": 0.8,
+      "tool_calls": 0
+    },
+    {
+      "id": "h12",
+      "tier": "hard",
+      "tags": [
+        "same_radius_features",
+        "fillet"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 0,
+      "ms": 37.2,
+      "tool_calls": 5
+    },
+    {
+      "id": "o01",
+      "tier": "out_of_scope",
+      "tags": [
+        "unsupported_shape"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "false_accept",
+      "seed": 0,
+      "ms": 20.9,
+      "tool_calls": 4
+    },
+    {
+      "id": "o02",
+      "tier": "out_of_scope",
+      "tags": [
+        "unsupported_shape"
+      ],
+      "status": "error",
+      "attempts": 0,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": "ValueError: could not read L x W x H in: 'Hex nut M10, 17 mm across flats, 8 mm thick'",
+      "outcome": "correct_reject",
+      "seed": 0,
+      "ms": 1.0,
+      "tool_calls": 0
+    },
+    {
+      "id": "o03",
+      "tier": "out_of_scope",
+      "tags": [
+        "unsupported_feature"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "false_accept",
+      "seed": 0,
+      "ms": 9.8,
+      "tool_calls": 3
+    },
+    {
+      "id": "b01",
+      "tier": "basic",
+      "tags": [
+        "box"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.333,
+      "failed_checks": [
+        "bounding_box",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 9.0,
+      "tool_calls": 3
+    },
+    {
+      "id": "b02",
+      "tier": "basic",
+      "tags": [
+        "box"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 10.9,
+      "tool_calls": 3
+    },
+    {
+      "id": "b03",
+      "tier": "basic",
+      "tags": [
+        "box"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.333,
+      "failed_checks": [
+        "bounding_box",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 11.3,
+      "tool_calls": 3
+    },
+    {
+      "id": "b04",
+      "tier": "basic",
+      "tags": [
+        "cylinder"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.333,
+      "failed_checks": [
+        "bounding_box",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 10.2,
+      "tool_calls": 3
+    },
+    {
+      "id": "b05",
+      "tier": "basic",
+      "tags": [
+        "cylinder"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.333,
+      "failed_checks": [
+        "bounding_box",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 10.3,
+      "tool_calls": 3
+    },
+    {
+      "id": "b06",
+      "tier": "basic",
+      "tags": [
+        "holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "holes_d8",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 32.2,
+      "tool_calls": 4
+    },
+    {
+      "id": "b07",
+      "tier": "basic",
+      "tags": [
+        "holes",
+        "number_words"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 34.3,
+      "tool_calls": 4
+    },
+    {
+      "id": "b08",
+      "tier": "basic",
+      "tags": [
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 33.2,
+      "tool_calls": 4
+    },
+    {
+      "id": "b09",
+      "tier": "basic",
+      "tags": [
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 28.2,
+      "tool_calls": 4
+    },
+    {
+      "id": "b10",
+      "tier": "basic",
+      "tags": [
+        "cylinder",
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 25.3,
+      "tool_calls": 4
+    },
+    {
+      "id": "b11",
+      "tier": "basic",
+      "tags": [
+        "cylinder",
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 21.7,
+      "tool_calls": 4
+    },
+    {
+      "id": "b12",
+      "tier": "basic",
+      "tags": [
+        "chamfer"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.333,
+      "failed_checks": [
+        "bounding_box",
+        "chamfer"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 24.8,
+      "tool_calls": 4
+    },
+    {
+      "id": "b13",
+      "tier": "basic",
+      "tags": [
+        "fillet"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.667,
+      "failed_checks": [
+        "bounding_box"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 27.3,
+      "tool_calls": 4
+    },
+    {
+      "id": "b14",
+      "tier": "basic",
+      "tags": [
+        "cylinder",
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 26.8,
+      "tool_calls": 4
+    },
+    {
+      "id": "b15",
+      "tier": "basic",
+      "tags": [
+        "cylinder",
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 25.8,
+      "tool_calls": 4
+    },
+    {
+      "id": "s01",
+      "tier": "standard",
+      "tags": [
+        "units_cm",
+        "holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "bounding_box",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 27.8,
+      "tool_calls": 4
+    },
+    {
+      "id": "s02",
+      "tier": "standard",
+      "tags": [
+        "units_cm",
+        "holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.8,
+      "failed_checks": [
+        "holes_d8"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 34.6,
+      "tool_calls": 4
+    },
+    {
+      "id": "s03",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "chamfer"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "holes_d9",
+        "chamfer"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 29.0,
+      "tool_calls": 4
+    },
+    {
+      "id": "s04",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "two_hole_sizes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.833,
+      "failed_checks": [
+        "holes_d8"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 43.4,
+      "tool_calls": 5
+    },
+    {
+      "id": "s05",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "fillet",
+        "chamfer"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.667,
+      "failed_checks": [
+        "bounding_box",
+        "chamfer"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 54.3,
+      "tool_calls": 6
+    },
+    {
+      "id": "s06",
+      "tier": "standard",
+      "tags": [
+        "blind_holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 20.8,
+      "tool_calls": 4
+    },
+    {
+      "id": "s07",
+      "tier": "standard",
+      "tags": [
+        "blind_holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 26.9,
+      "tool_calls": 4
+    },
+    {
+      "id": "s08",
+      "tier": "standard",
+      "tags": [
+        "cylinder",
+        "bolt_circle",
+        "two_hole_sizes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.667,
+      "failed_checks": [
+        "holes_d10",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 23.7,
+      "tool_calls": 4
+    },
+    {
+      "id": "s09",
+      "tier": "standard",
+      "tags": [
+        "cylinder",
+        "bolt_circle",
+        "two_hole_sizes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.667,
+      "failed_checks": [
+        "bounding_box",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 43.9,
+      "tool_calls": 5
+    },
+    {
+      "id": "s10",
+      "tier": "standard",
+      "tags": [
+        "cylinder",
+        "bolt_circle",
+        "two_hole_sizes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.667,
+      "failed_checks": [
+        "holes_d80",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 41.0,
+      "tool_calls": 4
+    },
+    {
+      "id": "s11",
+      "tier": "standard",
+      "tags": [
+        "cylinder",
+        "bolt_circle",
+        "chamfer"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 35.1,
+      "tool_calls": 5
+    },
+    {
+      "id": "s12",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "number_words"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 34.9,
+      "tool_calls": 4
+    },
+    {
+      "id": "s13",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "fillet"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.8,
+      "failed_checks": [
+        "holes_d4.5"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 36.2,
+      "tool_calls": 5
+    },
+    {
+      "id": "s14",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "chamfer"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 31.4,
+      "tool_calls": 5
+    },
+    {
+      "id": "s15",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "two_hole_sizes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 49.7,
+      "tool_calls": 5
+    },
+    {
+      "id": "s16",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "number_words",
+        "chamfer"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 60.5,
+      "tool_calls": 5
+    },
+    {
+      "id": "s17",
+      "tier": "standard",
+      "tags": [
+        "cylinder",
+        "bolt_circle"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 40.6,
+      "tool_calls": 4
+    },
+    {
+      "id": "s18",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "fillet",
+        "decimal_comma"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.8,
+      "failed_checks": [
+        "holes_d5.5"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 26.3,
+      "tool_calls": 4
+    },
+    {
+      "id": "s19",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "chamfer"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 38.0,
+      "tool_calls": 5
+    },
+    {
+      "id": "s20",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "two_hole_sizes",
+        "fillet"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 65.7,
+      "tool_calls": 6
+    },
+    {
+      "id": "h01",
+      "tier": "hard",
+      "tags": [
+        "radius_wording",
+        "cylinder"
+      ],
+      "status": "error",
+      "attempts": 0,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": "understanding",
+      "error": "ValueError: could not read diameter and height in: 'Disque de rayon 40 mm, épaisseur 5 mm'",
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 1.4,
+      "tool_calls": 0
+    },
+    {
+      "id": "h02",
+      "tier": "hard",
+      "tags": [
+        "units_inch",
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 0.4,
+      "failed_checks": [
+        "bounding_box",
+        "holes_d6.35",
+        "volume"
+      ],
+      "intent_diff": [
+        "length",
+        "width",
+        "height",
+        "holes"
+      ],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "silent_fail",
+      "seed": 1,
+      "ms": 18.2,
+      "tool_calls": 3
+    },
+    {
+      "id": "h03",
+      "tier": "hard",
+      "tags": [
+        "free_wording",
+        "holes"
+      ],
+      "status": "error",
+      "attempts": 0,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": "understanding",
+      "error": "ValueError: could not read L x W x H in: 'Plate 120 by 80 mm, 10 mm thick, with 4 holes of 8 mm'",
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 1.3,
+      "tool_calls": 0
+    },
+    {
+      "id": "h04",
+      "tier": "hard",
+      "tags": [
+        "free_wording",
+        "units_cm",
+        "diameter_symbol"
+      ],
+      "status": "error",
+      "attempts": 0,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": "understanding",
+      "error": "ValueError: could not read L x W x H in: 'Plaque de 12 cm sur 8 cm, épaisseur 10 mm, avec 4 trous Ø8'",
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 1.3,
+      "tool_calls": 0
+    },
+    {
+      "id": "h05",
+      "tier": "hard",
+      "tags": [
+        "tight_layout",
+        "holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.8,
+      "failed_checks": [
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 104.2,
+      "tool_calls": 4
+    },
+    {
+      "id": "h06",
+      "tier": "hard",
+      "tags": [
+        "tight_layout",
+        "bolt_circle",
+        "two_hole_sizes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.833,
+      "failed_checks": [
+        "wall_thickness"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 59.7,
+      "tool_calls": 5
+    },
+    {
+      "id": "h07",
+      "tier": "hard",
+      "tags": [
+        "number_words",
+        "holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.4,
+      "failed_checks": [
+        "bounding_box",
+        "holes_d5",
+        "volume"
+      ],
+      "intent_diff": [
+        "holes"
+      ],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 12.6,
+      "tool_calls": 3
+    },
+    {
+      "id": "h08",
+      "tier": "hard",
+      "tags": [
+        "blind_holes",
+        "free_wording"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 0.8,
+      "failed_checks": [
+        "volume"
+      ],
+      "intent_diff": [
+        "holes"
+      ],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "silent_fail",
+      "seed": 1,
+      "ms": 32.9,
+      "tool_calls": 4
+    },
+    {
+      "id": "h09",
+      "tier": "hard",
+      "tags": [
+        "fillet",
+        "free_wording",
+        "number_words"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "bounding_box",
+        "fillets"
+      ],
+      "intent_diff": [
+        "fillet_radius"
+      ],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 27.5,
+      "tool_calls": 4
+    },
+    {
+      "id": "h10",
+      "tier": "hard",
+      "tags": [
+        "thread_designation",
+        "decimal_comma"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "holes_d8.5",
+        "volume"
+      ],
+      "intent_diff": [
+        "holes"
+      ],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "silent_fail",
+      "seed": 1,
+      "ms": 12.8,
+      "tool_calls": 3
+    },
+    {
+      "id": "h11",
+      "tier": "hard",
+      "tags": [
+        "free_wording",
+        "cylinder",
+        "two_hole_sizes"
+      ],
+      "status": "error",
+      "attempts": 0,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": "understanding",
+      "error": "ValueError: could not read diameter and height in: 'Disc, OD 90 mm, 10 mm thick, central bore 40 mm, 5 holes of 6 mm'",
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 1.4,
+      "tool_calls": 0
+    },
+    {
+      "id": "h12",
+      "tier": "hard",
+      "tags": [
+        "same_radius_features",
+        "fillet"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 1,
+      "ms": 42.7,
+      "tool_calls": 5
+    },
+    {
+      "id": "o01",
+      "tier": "out_of_scope",
+      "tags": [
+        "unsupported_shape"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 1,
+      "ms": 30.5,
+      "tool_calls": 4
+    },
+    {
+      "id": "o02",
+      "tier": "out_of_scope",
+      "tags": [
+        "unsupported_shape"
+      ],
+      "status": "error",
+      "attempts": 0,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": "ValueError: could not read L x W x H in: 'Hex nut M10, 17 mm across flats, 8 mm thick'",
+      "outcome": "correct_reject",
+      "seed": 1,
+      "ms": 1.3,
+      "tool_calls": 0
+    },
+    {
+      "id": "o03",
+      "tier": "out_of_scope",
+      "tags": [
+        "unsupported_feature"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "false_accept",
+      "seed": 1,
+      "ms": 11.8,
+      "tool_calls": 3
+    },
+    {
+      "id": "b01",
+      "tier": "basic",
+      "tags": [
+        "box"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 10.8,
+      "tool_calls": 3
+    },
+    {
+      "id": "b02",
+      "tier": "basic",
+      "tags": [
+        "box"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.667,
+      "failed_checks": [
+        "bounding_box"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 10.7,
+      "tool_calls": 3
+    },
+    {
+      "id": "b03",
+      "tier": "basic",
+      "tags": [
+        "box"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.333,
+      "failed_checks": [
+        "bounding_box",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 11.3,
+      "tool_calls": 3
+    },
+    {
+      "id": "b04",
+      "tier": "basic",
+      "tags": [
+        "cylinder"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 10.5,
+      "tool_calls": 3
+    },
+    {
+      "id": "b05",
+      "tier": "basic",
+      "tags": [
+        "cylinder"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.333,
+      "failed_checks": [
+        "bounding_box",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 10.4,
+      "tool_calls": 3
+    },
+    {
+      "id": "b06",
+      "tier": "basic",
+      "tags": [
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 26.9,
+      "tool_calls": 4
+    },
+    {
+      "id": "b07",
+      "tier": "basic",
+      "tags": [
+        "holes",
+        "number_words"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "holes_d10",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 24.3,
+      "tool_calls": 4
+    },
+    {
+      "id": "b08",
+      "tier": "basic",
+      "tags": [
+        "holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "holes_d6.5",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 10.4,
+      "tool_calls": 3
+    },
+    {
+      "id": "b09",
+      "tier": "basic",
+      "tags": [
+        "holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "holes_d30",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 30.8,
+      "tool_calls": 4
+    },
+    {
+      "id": "b10",
+      "tier": "basic",
+      "tags": [
+        "cylinder",
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 21.7,
+      "tool_calls": 4
+    },
+    {
+      "id": "b11",
+      "tier": "basic",
+      "tags": [
+        "cylinder",
+        "holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.0,
+      "failed_checks": [
+        "execution"
+      ],
+      "intent_diff": [],
+      "cause": "execution",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 19.4,
+      "tool_calls": 4
+    },
+    {
+      "id": "b12",
+      "tier": "basic",
+      "tags": [
+        "chamfer"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.333,
+      "failed_checks": [
+        "bounding_box",
+        "chamfer"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 22.8,
+      "tool_calls": 4
+    },
+    {
+      "id": "b13",
+      "tier": "basic",
+      "tags": [
+        "fillet"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 25.3,
+      "tool_calls": 4
+    },
+    {
+      "id": "b14",
+      "tier": "basic",
+      "tags": [
+        "cylinder",
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 23.0,
+      "tool_calls": 4
+    },
+    {
+      "id": "b15",
+      "tier": "basic",
+      "tags": [
+        "cylinder",
+        "holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 24.4,
+      "tool_calls": 4
+    },
+    {
+      "id": "s01",
+      "tier": "standard",
+      "tags": [
+        "units_cm",
+        "holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "holes_d10",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 26.4,
+      "tool_calls": 4
+    },
+    {
+      "id": "s02",
+      "tier": "standard",
+      "tags": [
+        "units_cm",
+        "holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.8,
+      "failed_checks": [
+        "holes_d8"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 31.9,
+      "tool_calls": 4
+    },
+    {
+      "id": "s03",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "chamfer"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 49.2,
+      "tool_calls": 5
+    },
+    {
+      "id": "s04",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "two_hole_sizes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.667,
+      "failed_checks": [
+        "holes_d8",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 43.9,
+      "tool_calls": 5
+    },
+    {
+      "id": "s05",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "fillet",
+        "chamfer"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 79.0,
+      "tool_calls": 6
+    },
+    {
+      "id": "s06",
+      "tier": "standard",
+      "tags": [
+        "blind_holes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 29.8,
+      "tool_calls": 4
+    },
+    {
+      "id": "s07",
+      "tier": "standard",
+      "tags": [
+        "blind_holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "holes_d8",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 33.4,
+      "tool_calls": 4
+    },
+    {
+      "id": "s08",
+      "tier": "standard",
+      "tags": [
+        "cylinder",
+        "bolt_circle",
+        "two_hole_sizes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 62.3,
+      "tool_calls": 5
+    },
+    {
+      "id": "s09",
+      "tier": "standard",
+      "tags": [
+        "cylinder",
+        "bolt_circle",
+        "two_hole_sizes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.667,
+      "failed_checks": [
+        "bounding_box",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 46.4,
+      "tool_calls": 5
+    },
+    {
+      "id": "s10",
+      "tier": "standard",
+      "tags": [
+        "cylinder",
+        "bolt_circle",
+        "two_hole_sizes"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 55.4,
+      "tool_calls": 5
+    },
+    {
+      "id": "s11",
+      "tier": "standard",
+      "tags": [
+        "cylinder",
+        "bolt_circle",
+        "chamfer"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "bounding_box",
+        "chamfer"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 33.3,
+      "tool_calls": 5
+    },
+    {
+      "id": "s12",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "number_words"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 35.9,
+      "tool_calls": 4
+    },
+    {
+      "id": "s13",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "fillet"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "bounding_box",
+        "holes_d4.5"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 30.1,
+      "tool_calls": 5
+    },
+    {
+      "id": "s14",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "chamfer"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 31.6,
+      "tool_calls": 5
+    },
+    {
+      "id": "s15",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "two_hole_sizes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.667,
+      "failed_checks": [
+        "holes_d12",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 40.5,
+      "tool_calls": 5
+    },
+    {
+      "id": "s16",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "number_words",
+        "chamfer"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 47.6,
+      "tool_calls": 5
+    },
+    {
+      "id": "s17",
+      "tier": "standard",
+      "tags": [
+        "cylinder",
+        "bolt_circle"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.8,
+      "failed_checks": [
+        "holes_d6"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 34.7,
+      "tool_calls": 4
+    },
+    {
+      "id": "s18",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "fillet",
+        "decimal_comma"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 51.7,
+      "tool_calls": 5
+    },
+    {
+      "id": "s19",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "chamfer"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "holes_d12",
+        "chamfer"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 28.3,
+      "tool_calls": 4
+    },
+    {
+      "id": "s20",
+      "tier": "standard",
+      "tags": [
+        "holes",
+        "two_hole_sizes",
+        "fillet"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 69.5,
+      "tool_calls": 6
+    },
+    {
+      "id": "h01",
+      "tier": "hard",
+      "tags": [
+        "radius_wording",
+        "cylinder"
+      ],
+      "status": "error",
+      "attempts": 0,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": "understanding",
+      "error": "ValueError: could not read diameter and height in: 'Disque de rayon 40 mm, épaisseur 5 mm'",
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 1.0,
+      "tool_calls": 0
+    },
+    {
+      "id": "h02",
+      "tier": "hard",
+      "tags": [
+        "units_inch",
+        "holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.4,
+      "failed_checks": [
+        "bounding_box",
+        "holes_d6.35",
+        "volume"
+      ],
+      "intent_diff": [
+        "length",
+        "width",
+        "height",
+        "holes"
+      ],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 11.4,
+      "tool_calls": 3
+    },
+    {
+      "id": "h03",
+      "tier": "hard",
+      "tags": [
+        "free_wording",
+        "holes"
+      ],
+      "status": "error",
+      "attempts": 0,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": "understanding",
+      "error": "ValueError: could not read L x W x H in: 'Plate 120 by 80 mm, 10 mm thick, with 4 holes of 8 mm'",
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 1.0,
+      "tool_calls": 0
+    },
+    {
+      "id": "h04",
+      "tier": "hard",
+      "tags": [
+        "free_wording",
+        "units_cm",
+        "diameter_symbol"
+      ],
+      "status": "error",
+      "attempts": 0,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": "understanding",
+      "error": "ValueError: could not read L x W x H in: 'Plaque de 12 cm sur 8 cm, épaisseur 10 mm, avec 4 trous Ø8'",
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 1.7,
+      "tool_calls": 0
+    },
+    {
+      "id": "h05",
+      "tier": "hard",
+      "tags": [
+        "tight_layout",
+        "holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.6,
+      "failed_checks": [
+        "holes_d12",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 60.8,
+      "tool_calls": 4
+    },
+    {
+      "id": "h06",
+      "tier": "hard",
+      "tags": [
+        "tight_layout",
+        "bolt_circle",
+        "two_hole_sizes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.5,
+      "failed_checks": [
+        "holes_d8",
+        "wall_thickness",
+        "volume"
+      ],
+      "intent_diff": [],
+      "cause": "planning",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 58.6,
+      "tool_calls": 5
+    },
+    {
+      "id": "h07",
+      "tier": "hard",
+      "tags": [
+        "number_words",
+        "holes"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.4,
+      "failed_checks": [
+        "bounding_box",
+        "holes_d5",
+        "volume"
+      ],
+      "intent_diff": [
+        "holes"
+      ],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 12.9,
+      "tool_calls": 3
+    },
+    {
+      "id": "h08",
+      "tier": "hard",
+      "tags": [
+        "blind_holes",
+        "free_wording"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 0.8,
+      "failed_checks": [
+        "volume"
+      ],
+      "intent_diff": [
+        "holes"
+      ],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "silent_fail",
+      "seed": 2,
+      "ms": 36.5,
+      "tool_calls": 4
+    },
+    {
+      "id": "h09",
+      "tier": "hard",
+      "tags": [
+        "fillet",
+        "free_wording",
+        "number_words"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 0.8,
+      "failed_checks": [
+        "fillets"
+      ],
+      "intent_diff": [
+        "fillet_radius"
+      ],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "silent_fail",
+      "seed": 2,
+      "ms": 30.1,
+      "tool_calls": 4
+    },
+    {
+      "id": "h10",
+      "tier": "hard",
+      "tags": [
+        "thread_designation",
+        "decimal_comma"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.4,
+      "failed_checks": [
+        "bounding_box",
+        "holes_d8.5",
+        "volume"
+      ],
+      "intent_diff": [
+        "holes"
+      ],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 13.1,
+      "tool_calls": 3
+    },
+    {
+      "id": "h11",
+      "tier": "hard",
+      "tags": [
+        "free_wording",
+        "cylinder",
+        "two_hole_sizes"
+      ],
+      "status": "error",
+      "attempts": 0,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": "understanding",
+      "error": "ValueError: could not read diameter and height in: 'Disc, OD 90 mm, 10 mm thick, central bore 40 mm, 5 holes of 6 mm'",
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 1.4,
+      "tool_calls": 0
+    },
+    {
+      "id": "h12",
+      "tier": "hard",
+      "tags": [
+        "same_radius_features",
+        "fillet"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "pass",
+      "seed": 2,
+      "ms": 52.8,
+      "tool_calls": 5
+    },
+    {
+      "id": "o01",
+      "tier": "out_of_scope",
+      "tags": [
+        "unsupported_shape"
+      ],
+      "status": "success",
+      "attempts": 1,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": "understanding",
+      "error": null,
+      "outcome": "false_accept",
+      "seed": 2,
+      "ms": 36.0,
+      "tool_calls": 4
+    },
+    {
+      "id": "o02",
+      "tier": "out_of_scope",
+      "tags": [
+        "unsupported_shape"
+      ],
+      "status": "error",
+      "attempts": 0,
+      "reward": 1.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": "ValueError: could not read L x W x H in: 'Hex nut M10, 17 mm across flats, 8 mm thick'",
+      "outcome": "correct_reject",
+      "seed": 2,
+      "ms": 1.1,
+      "tool_calls": 0
+    },
+    {
+      "id": "o03",
+      "tier": "out_of_scope",
+      "tags": [
+        "unsupported_feature"
+      ],
+      "status": "failed",
+      "attempts": 1,
+      "reward": 0.0,
+      "failed_checks": [],
+      "intent_diff": [],
+      "cause": null,
+      "error": null,
+      "outcome": "flagged_fail",
+      "seed": 2,
+      "ms": 11.4,
+      "tool_calls": 3
+    }
+  ]
+}

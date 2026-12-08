@@ -7,8 +7,8 @@
     "undetected_faults": 0,
     "mean_attempts": 1,
     "mean_tool_calls": 4.45,
-    "p50_ms": 34.10858900002722,
-    "p95_ms": 55.74043499996151,
+    "p50_ms": 36.043945000017175,
+    "p95_ms": 50.84990199998174,
     "rows": [
       {
         "id": "plate-4holes-fr",
@@ -16,7 +16,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 55.74043499996151,
+        "ms": 50.082984000027864,
         "injected": []
       },
       {
@@ -25,7 +25,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 39.34358499998325,
+        "ms": 26.27267100001518,
         "injected": []
       },
       {
@@ -34,7 +34,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 11.92421700000068,
+        "ms": 9.069197999963308,
         "injected": []
       },
       {
@@ -43,7 +43,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 16.438999000001786,
+        "ms": 18.388119999997343,
         "injected": []
       },
       {
@@ -52,7 +52,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 17.478035999999975,
+        "ms": 20.716944000014337,
         "injected": []
       },
       {
@@ -61,7 +61,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 39.777114000003166,
+        "ms": 49.57247999999481,
         "injected": []
       },
       {
@@ -70,7 +70,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 16.45188899999539,
+        "ms": 18.619287000035456,
         "injected": []
       },
       {
@@ -79,7 +79,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 34.10858900002722,
+        "ms": 36.043945000017175,
         "injected": []
       },
       {
@@ -88,7 +88,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 6,
-        "ms": 51.91493500001343,
+        "ms": 50.84990199998174,
         "injected": []
       },
       {
@@ -97,7 +97,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 19.817778999993152,
+        "ms": 18.387136999990616,
         "injected": []
       },
       {
@@ -106,7 +106,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 40.78137700003026,
+        "ms": 42.64259500001799,
         "injected": []
       },
       {
@@ -115,7 +115,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 36.979363000000376,
+        "ms": 36.090195999975094,
         "injected": []
       },
       {
@@ -124,7 +124,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 17.21731399999271,
+        "ms": 17.528086000027088,
         "injected": []
       },
       {
@@ -133,7 +133,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 6.989814999997179,
+        "ms": 7.70879800001012,
         "injected": []
       },
       {
@@ -142,7 +142,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 16.638641000042753,
+        "ms": 17.452691000016785,
         "injected": []
       },
       {
@@ -151,7 +151,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 30.27521000001343,
+        "ms": 31.621072999996613,
         "injected": []
       },
       {
@@ -160,7 +160,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 35.952670000028775,
+        "ms": 39.49070100003382,
         "injected": []
       },
       {
@@ -169,7 +169,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 40.366824999978235,
+        "ms": 40.49626799996986,
         "injected": []
       },
       {
@@ -178,7 +178,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 29.97171399999843,
+        "ms": 36.36794499999496,
         "injected": []
       },
       {
@@ -187,7 +187,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 66.68483699996841,
+        "ms": 53.214438999987124,
         "injected": []
       }
     ]
@@ -200,8 +200,8 @@
     "undetected_faults": 0,
     "mean_attempts": 1,
     "mean_tool_calls": 4.37,
-    "p50_ms": 26.534002999994755,
-    "p95_ms": 52.414314000031936,
+    "p50_ms": 29.030532999968273,
+    "p95_ms": 59.94838899999877,
     "rows": [
       {
         "id": "plate-4holes-fr",
@@ -209,7 +209,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 52.414314000031936,
+        "ms": 46.243281999977626,
         "injected": [
           "off_by_one"
         ]
@@ -220,7 +220,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 38.022472000022844,
+        "ms": 31.31391499999836,
         "injected": [
           "radius_for_diameter"
         ]
@@ -231,7 +231,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 11.289093000016237,
+        "ms": 10.154904999978953,
         "injected": [
           "radius_for_diameter"
         ]
@@ -242,7 +242,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 22.618122000039875,
+        "ms": 22.250531999986833,
         "injected": [
           "none"
         ]
@@ -253,7 +253,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 22.339593000026525,
+        "ms": 25.786735999986377,
         "injected": [
           "none"
         ]
@@ -264,7 +264,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 58.71912200001361,
+        "ms": 59.94838899999877,
         "injected": [
           "none"
         ]
@@ -275,7 +275,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 23.54976499998429,
+        "ms": 22.12199400003101,
         "injected": [
           "none"
         ]
@@ -286,7 +286,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 26.23579700002665,
+        "ms": 30.042328000035923,
         "injected": [
           "drop_holes"
         ]
@@ -297,7 +297,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 6,
-        "ms": 51.142123000033735,
+        "ms": 67.89170700000113,
         "injected": [
           "none"
         ]
@@ -308,7 +308,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 18.13788599997679,
+        "ms": 23.813927999981388,
         "injected": [
           "none"
         ]
@@ -319,7 +319,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 40.56855800001813,
+        "ms": 53.269989999989775,
         "injected": [
           "swap_axes"
         ]
@@ -330,7 +330,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 42.342759999996815,
+        "ms": 37.68544199999724,
         "injected": [
           "swap_axes"
         ]
@@ -341,7 +341,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 23.051012999985687,
+        "ms": 18.196504999991703,
         "injected": [
           "none"
         ]
@@ -352,7 +352,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 14.119771999958175,
+        "ms": 7.727237999972658,
         "injected": [
           "drop_holes"
         ]
@@ -363,7 +363,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 23.17014600004086,
+        "ms": 17.79236899994885,
         "injected": [
           "none"
         ]
@@ -374,7 +374,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 37.943798000014795,
+        "ms": 35.862398000006124,
         "injected": [
           "none"
         ]
@@ -385,7 +385,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 41.53017400000181,
+        "ms": 35.102166999990914,
         "injected": [
           "hole_outside"
         ]
@@ -396,7 +396,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 35.039868000012575,
+        "ms": 35.30521999999792,
         "injected": [
           "hole_outside"
         ]
@@ -407,7 +407,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 26.240548000032504,
+        "ms": 37.534092000043984,
         "injected": [
           "none"
         ]
@@ -418,7 +418,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 47.03620100002581,
+        "ms": 60.90910700004315,
         "injected": [
           "hole_outside"
         ]
@@ -429,7 +429,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 35.56635500001448,
+        "ms": 40.43386699999019,
         "injected": [
           "none"
         ]
@@ -440,7 +440,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 20.709886999952687,
+        "ms": 24.55196400001114,
         "injected": [
           "none"
         ]
@@ -451,7 +451,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 7.970961000012267,
+        "ms": 9.05723900001476,
         "injected": [
           "drop_holes"
         ]
@@ -462,7 +462,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 14.772285999981705,
+        "ms": 17.218489999947906,
         "injected": [
           "unit_x10"
         ]
@@ -473,7 +473,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 18.054157999984,
+        "ms": 20.701888000019153,
         "injected": [
           "none"
         ]
@@ -484,7 +484,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 15.3862210000284,
+        "ms": 17.024747999982992,
         "injected": [
           "drop_holes"
         ]
@@ -495,7 +495,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 14.233248999971693,
+        "ms": 18.12590000002956,
         "injected": [
           "none"
         ]
@@ -506,7 +506,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 28.61548800001401,
+        "ms": 35.32728700002963,
         "injected": [
           "hole_outside"
         ]
@@ -517,7 +517,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 6,
-        "ms": 45.33026199999313,
+        "ms": 50.86267799998723,
         "injected": [
           "unit_x10"
         ]
@@ -528,7 +528,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 15.253335000011248,
+        "ms": 18.863132999968002,
         "injected": [
           "none"
         ]
@@ -539,7 +539,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 14.020038000012391,
+        "ms": 22.66456500001368,
         "injected": [
           "drop_holes"
         ]
@@ -550,7 +550,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 29.476413999987017,
+        "ms": 38.76627799996868,
         "injected": [
           "swap_axes"
         ]
@@ -561,7 +561,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 13.394505000007939,
+        "ms": 18.189770999981647,
         "injected": [
           "none"
         ]
@@ -572,7 +572,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 6.122171000015442,
+        "ms": 8.635428999980377,
         "injected": [
           "none"
         ]
@@ -583,7 +583,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 13.791650999962712,
+        "ms": 17.47805699994842,
         "injected": [
           "none"
         ]
@@ -594,7 +594,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 26.534002999994755,
+        "ms": 31.128718999980265,
         "injected": [
           "none"
         ]
@@ -605,7 +605,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 26.814326000021538,
+        "ms": 35.942653999995855,
         "injected": [
           "none"
         ]
@@ -616,7 +616,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 28.729180000027554,
+        "ms": 40.352101999985734,
         "injected": [
           "off_by_one"
         ]
@@ -627,7 +627,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 42.76784299997871,
+        "ms": 28.26899299998331,
         "injected": [
           "none"
         ]
@@ -638,7 +638,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 36.637252999980774,
+        "ms": 36.44157799999448,
         "injected": [
           "drop_holes"
         ]
@@ -649,7 +649,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 22.11140100001785,
+        "ms": 18.782837000003383,
         "injected": [
           "drop_holes"
         ]
@@ -660,7 +660,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 20.170844000006127,
+        "ms": 26.862640999979703,
         "injected": [
           "hole_outside"
         ]
@@ -671,7 +671,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 6.840734999968845,
+        "ms": 8.675845999960075,
         "injected": [
           "none"
         ]
@@ -682,7 +682,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 16.449714000032145,
+        "ms": 20.289852999951563,
         "injected": [
           "off_by_one"
         ]
@@ -693,7 +693,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 7.887874000005013,
+        "ms": 9.177309999984118,
         "injected": [
           "drop_holes"
         ]
@@ -704,7 +704,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 49.65967900000123,
+        "ms": 44.938352000031045,
         "injected": [
           "none"
         ]
@@ -715,7 +715,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 36.48040799998853,
+        "ms": 30.26033800000505,
         "injected": [
           "off_by_one"
         ]
@@ -726,7 +726,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 46.09166500000583,
+        "ms": 36.801189000016166,
         "injected": [
           "radius_for_diameter"
         ]
@@ -737,7 +737,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 6,
-        "ms": 59.508394999966185,
+        "ms": 52.134673000011844,
         "injected": [
           "none"
         ]
@@ -748,7 +748,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 25.816985999995268,
+        "ms": 18.471349999970244,
         "injected": [
           "none"
         ]
@@ -759,7 +759,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 54.97102999999015,
+        "ms": 42.53292600003533,
         "injected": [
           "none"
         ]
@@ -770,7 +770,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 48.40378500000497,
+        "ms": 42.113403999962884,
         "injected": [
           "unit_x10"
         ]
@@ -781,7 +781,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 21.333149999975376,
+        "ms": 20.183767999981228,
         "injected": [
           "none"
         ]
@@ -792,7 +792,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 9.501229000022704,
+        "ms": 9.414009000010992,
         "injected": [
           "none"
         ]
@@ -803,7 +803,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 22.792032000040763,
+        "ms": 21.36299000000008,
         "injected": [
           "none"
         ]
@@ -814,7 +814,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 38.25337699998954,
+        "ms": 39.11734300004355,
         "injected": [
           "unit_x10"
         ]
@@ -825,7 +825,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 35.81782000003386,
+        "ms": 40.306103999967036,
         "injected": [
           "none"
         ]
@@ -836,7 +836,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 29.32103900002403,
+        "ms": 33.66373700004033,
         "injected": [
           "swap_axes"
         ]
@@ -847,7 +847,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 40.203488999964065,
+        "ms": 35.874278999983744,
         "injected": [
           "none"
         ]
@@ -858,7 +858,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 57.10283700000218,
+        "ms": 62.386842000023535,
         "injected": [
           "none"
         ]
@@ -869,7 +869,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 48.039182000024994,
+        "ms": 46.83847699999433,
         "injected": [
           "none"
         ]
@@ -880,7 +880,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 17.085355000006075,
+        "ms": 21.984271000007993,
         "injected": [
           "swap_axes"
         ]
@@ -891,7 +891,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 9.577605000004041,
+        "ms": 9.671873000002051,
         "injected": [
           "none"
         ]
@@ -902,7 +902,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 26.53302999999596,
+        "ms": 23.927049999997507,
         "injected": [
           "off_by_one"
         ]
@@ -913,7 +913,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 18.212964000042575,
+        "ms": 22.217855000008058,
         "injected": [
           "hole_outside"
         ]
@@ -924,7 +924,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 41.13086000000976,
+        "ms": 59.818040999971345,
         "injected": [
           "none"
         ]
@@ -935,7 +935,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 15.841524999984813,
+        "ms": 22.60161400005245,
         "injected": [
           "none"
         ]
@@ -946,7 +946,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 42.682161000016094,
+        "ms": 56.549820999975964,
         "injected": [
           "off_by_one"
         ]
@@ -957,7 +957,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 6,
-        "ms": 51.974358999984815,
+        "ms": 65.74929599997859,
         "injected": [
           "none"
         ]
@@ -968,7 +968,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 18.231218999972043,
+        "ms": 24.834182999995846,
         "injected": [
           "none"
         ]
@@ -979,7 +979,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 43.67117900000039,
+        "ms": 56.520250999994914,
         "injected": [
           "none"
         ]
@@ -990,7 +990,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 34.80803200000082,
+        "ms": 44.38775400001305,
         "injected": [
           "hole_outside"
         ]
@@ -1001,7 +1001,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 19.44334299997763,
+        "ms": 21.388942999976734,
         "injected": [
           "none"
         ]
@@ -1012,7 +1012,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 11.050364000027457,
+        "ms": 9.74382900000137,
         "injected": [
           "none"
         ]
@@ -1023,7 +1023,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 18.975502999978744,
+        "ms": 17.246955000018716,
         "injected": [
           "none"
         ]
@@ -1034,7 +1034,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 39.26268100002517,
+        "ms": 30.062317000044914,
         "injected": [
           "none"
         ]
@@ -1045,7 +1045,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 31.750270999964414,
+        "ms": 26.170784999976604,
         "injected": [
           "swap_axes"
         ]
@@ -1056,7 +1056,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 40.86193099999491,
+        "ms": 36.1842910000405,
         "injected": [
           "none"
         ]
@@ -1067,7 +1067,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 40.40652899999486,
+        "ms": 28.910286999973778,
         "injected": [
           "radius_for_diameter"
         ]
@@ -1078,7 +1078,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 15.82522199998948,
+        "ms": 21.2641050000002,
         "injected": [
           "drop_holes"
         ]
@@ -1089,7 +1089,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 26.439825000011297,
+        "ms": 33.21035099997971,
         "injected": [
           "swap_axes"
         ]
@@ -1100,7 +1100,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 48.46558899998854,
+        "ms": 32.43925500004252,
         "injected": [
           "none"
         ]
@@ -1111,7 +1111,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 9.464839000031589,
+        "ms": 11.99207099995192,
         "injected": [
           "none"
         ]
@@ -1122,7 +1122,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 15.830610999955752,
+        "ms": 21.400355000025684,
         "injected": [
           "swap_axes"
         ]
@@ -1133,7 +1133,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 6.8259390000093845,
+        "ms": 11.051903999998558,
         "injected": [
           "drop_holes"
         ]
@@ -1144,7 +1144,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 41.95879899998545,
+        "ms": 55.84704999995438,
         "injected": [
           "none"
         ]
@@ -1155,7 +1155,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 14.888308000024608,
+        "ms": 22.2103529999913,
         "injected": [
           "none"
         ]
@@ -1166,7 +1166,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 33.143248999977004,
+        "ms": 41.596007999999074,
         "injected": [
           "none"
         ]
@@ -1177,7 +1177,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 6,
-        "ms": 52.49942799997598,
+        "ms": 61.8622339999888,
         "injected": [
           "none"
         ]
@@ -1188,7 +1188,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 17.805035999970187,
+        "ms": 22.246316000007482,
         "injected": [
           "none"
         ]
@@ -1199,7 +1199,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 39.637515999970674,
+        "ms": 52.44199599997046,
         "injected": [
           "none"
         ]
@@ -1210,7 +1210,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 40.59237399997073,
+        "ms": 37.56455000001324,
         "injected": [
           "swap_axes"
         ]
@@ -1221,7 +1221,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 22.376234999967437,
+        "ms": 17.269774999988385,
         "injected": [
           "unit_x10"
         ]
@@ -1232,7 +1232,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 10.334478999993735,
+        "ms": 8.678385999985494,
         "injected": [
           "none"
         ]
@@ -1243,7 +1243,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 23.300680000033935,
+        "ms": 19.374062999986563,
         "injected": [
           "none"
         ]
@@ -1254,7 +1254,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 30.137914999954774,
+        "ms": 29.030532999968273,
         "injected": [
           "none"
         ]
@@ -1265,7 +1265,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 34.485484000015276,
+        "ms": 30.758837999997013,
         "injected": [
           "none"
         ]
@@ -1276,7 +1276,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 36.59134299999778,
+        "ms": 32.866746999957286,
         "injected": [
           "hole_outside"
         ]
@@ -1287,7 +1287,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 26.363849999995637,
+        "ms": 25.556534999964242,
         "injected": [
           "unit_x10"
         ]
@@ -1298,7 +1298,7 @@
         "ok": false,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 46.44641599998067,
+        "ms": 44.80018399999608,
         "injected": [
           "swap_axes"
         ]
@@ -1313,8 +1313,8 @@
     "undetected_faults": 1,
     "mean_attempts": 1.63,
     "mean_tool_calls": 7.21,
-    "p50_ms": 44.63929600001393,
-    "p95_ms": 117.86473300003308,
+    "p50_ms": 43.71738400004688,
+    "p95_ms": 107.23739700000579,
     "rows": [
       {
         "id": "plate-4holes-fr",
@@ -1322,7 +1322,7 @@
         "ok": true,
         "attempts": 3,
         "tool_calls": 15,
-        "ms": 120.12428799999952,
+        "ms": 128.27333199999202,
         "injected": [
           "off_by_one",
           "off_by_one",
@@ -1335,7 +1335,7 @@
         "ok": true,
         "attempts": 3,
         "tool_calls": 12,
-        "ms": 74.73263700001098,
+        "ms": 88.22358899999472,
         "injected": [
           "radius_for_diameter",
           "off_by_one",
@@ -1348,7 +1348,7 @@
         "ok": true,
         "attempts": 3,
         "tool_calls": 9,
-        "ms": 24.304955999980393,
+        "ms": 21.521746999951574,
         "injected": [
           "radius_for_diameter",
           "drop_holes",
@@ -1361,7 +1361,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 17.63582099999894,
+        "ms": 23.180334000016956,
         "injected": [
           "none"
         ]
@@ -1372,7 +1372,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 21.87434000001076,
+        "ms": 29.018765000046187,
         "injected": [
           "none"
         ]
@@ -1383,7 +1383,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 53.41556299998729,
+        "ms": 45.98620600000913,
         "injected": [
           "none"
         ]
@@ -1394,7 +1394,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 19.74411800000553,
+        "ms": 16.29537700000583,
         "injected": [
           "none"
         ]
@@ -1405,7 +1405,7 @@
         "ok": true,
         "attempts": 3,
         "tool_calls": 14,
-        "ms": 81.75712899998189,
+        "ms": 76.95385200003102,
         "injected": [
           "drop_holes",
           "swap_axes",
@@ -1418,7 +1418,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 6,
-        "ms": 53.74458199997889,
+        "ms": 50.020003000042834,
         "injected": [
           "none"
         ]
@@ -1429,7 +1429,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 23.367836999966585,
+        "ms": 18.436267999959455,
         "injected": [
           "none"
         ]
@@ -1440,7 +1440,7 @@
         "ok": false,
         "attempts": 3,
         "tool_calls": 14,
-        "ms": 133.02142800000638,
+        "ms": 106.73607699999366,
         "injected": [
           "swap_axes",
           "hole_outside",
@@ -1453,7 +1453,7 @@
         "ok": true,
         "attempts": 3,
         "tool_calls": 14,
-        "ms": 99.28737799998544,
+        "ms": 93.74273299999913,
         "injected": [
           "swap_axes",
           "drop_holes",
@@ -1466,7 +1466,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 16.842994000001,
+        "ms": 15.621633000023394,
         "injected": [
           "none"
         ]
@@ -1477,7 +1477,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 6,
-        "ms": 13.603892999981326,
+        "ms": 13.457501999994292,
         "injected": [
           "drop_holes",
           "none"
@@ -1489,7 +1489,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 14.0006029999995,
+        "ms": 17.598540999983925,
         "injected": [
           "none"
         ]
@@ -1500,7 +1500,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 28.745296000010967,
+        "ms": 27.60121099998969,
         "injected": [
           "none"
         ]
@@ -1511,7 +1511,7 @@
         "ok": true,
         "attempts": 3,
         "tool_calls": 12,
-        "ms": 87.59853100002601,
+        "ms": 84.62998400000288,
         "injected": [
           "hole_outside",
           "off_by_one",
@@ -1524,7 +1524,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 10,
-        "ms": 66.93756499998926,
+        "ms": 65.90489100000241,
         "injected": [
           "hole_outside",
           "none"
@@ -1536,7 +1536,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 27.765569999985473,
+        "ms": 27.31132499997102,
         "injected": [
           "none"
         ]
@@ -1547,7 +1547,7 @@
         "ok": true,
         "attempts": 3,
         "tool_calls": 15,
-        "ms": 175.01832100003867,
+        "ms": 116.90790699998388,
         "injected": [
           "hole_outside",
           "radius_for_diameter",
@@ -1560,7 +1560,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 61.43761399999903,
+        "ms": 34.54033099995968,
         "injected": [
           "none"
         ]
@@ -1571,7 +1571,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 35.81164100000933,
+        "ms": 23.520703999963644,
         "injected": [
           "none"
         ]
@@ -1582,7 +1582,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 6,
-        "ms": 18.821733999971002,
+        "ms": 15.209467000033783,
         "injected": [
           "drop_holes",
           "none"
@@ -1594,7 +1594,7 @@
         "ok": true,
         "attempts": 3,
         "tool_calls": 12,
-        "ms": 60.484311999971396,
+        "ms": 51.191932000051565,
         "injected": [
           "unit_x10",
           "swap_axes",
@@ -1607,7 +1607,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 29.881390000014107,
+        "ms": 18.631037999966793,
         "injected": [
           "none"
         ]
@@ -1618,7 +1618,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 9,
-        "ms": 105.2222229999984,
+        "ms": 55.96956000005093,
         "injected": [
           "drop_holes",
           "none"
@@ -1630,7 +1630,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 34.21791400000984,
+        "ms": 16.812466000033055,
         "injected": [
           "none"
         ]
@@ -1641,7 +1641,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 10,
-        "ms": 127.21861199997875,
+        "ms": 64.62371899999653,
         "injected": [
           "hole_outside",
           "none"
@@ -1653,7 +1653,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 12,
-        "ms": 186.45183500001394,
+        "ms": 97.81388099997912,
         "injected": [
           "unit_x10",
           "none"
@@ -1665,7 +1665,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 34.16020899999239,
+        "ms": 16.689196000015727,
         "injected": [
           "none"
         ]
@@ -1676,7 +1676,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 9,
-        "ms": 94.88251099998024,
+        "ms": 55.46754800002418,
         "injected": [
           "drop_holes",
           "none"
@@ -1688,7 +1688,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 10,
-        "ms": 94.76455600002964,
+        "ms": 65.23424099998465,
         "injected": [
           "swap_axes",
           "none"
@@ -1700,7 +1700,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 16.588200999990477,
+        "ms": 16.136381000023903,
         "injected": [
           "none"
         ]
@@ -1711,7 +1711,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 6.899400999998306,
+        "ms": 9.433746000013343,
         "injected": [
           "none"
         ]
@@ -1722,7 +1722,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 17.266871999993327,
+        "ms": 15.740788000016437,
         "injected": [
           "none"
         ]
@@ -1733,7 +1733,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 47.33211099994605,
+        "ms": 27.220942000042214,
         "injected": [
           "none"
         ]
@@ -1744,7 +1744,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 47.60475999995606,
+        "ms": 31.508736000034787,
         "injected": [
           "none"
         ]
@@ -1755,7 +1755,7 @@
         "ok": true,
         "attempts": 3,
         "tool_calls": 15,
-        "ms": 114.23804100002144,
+        "ms": 101.14348600001222,
         "injected": [
           "off_by_one",
           "radius_for_diameter",
@@ -1768,7 +1768,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 33.868571000027714,
+        "ms": 27.609253999969496,
         "injected": [
           "none"
         ]
@@ -1779,7 +1779,7 @@
         "ok": false,
         "attempts": 3,
         "tool_calls": 13,
-        "ms": 97.22322999999733,
+        "ms": 79.35352000004059,
         "injected": [
           "drop_holes",
           "radius_for_diameter",
@@ -1792,7 +1792,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 9,
-        "ms": 56.22259900002291,
+        "ms": 51.11693300000297,
         "injected": [
           "drop_holes",
           "none"
@@ -1804,7 +1804,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 8,
-        "ms": 47.64790299998367,
+        "ms": 43.33507199999076,
         "injected": [
           "hole_outside",
           "none"
@@ -1816,7 +1816,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 9.413332000008268,
+        "ms": 8.395009999958347,
         "injected": [
           "none"
         ]
@@ -1827,7 +1827,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 8,
-        "ms": 38.440739000009216,
+        "ms": 36.61434399998598,
         "injected": [
           "off_by_one",
           "none"
@@ -1839,7 +1839,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 7,
-        "ms": 44.63929600001393,
+        "ms": 28.190829999971356,
         "injected": [
           "drop_holes",
           "none"
@@ -1851,7 +1851,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 49.520845000017744,
+        "ms": 46.774695000010524,
         "injected": [
           "none"
         ]
@@ -1862,7 +1862,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 8,
-        "ms": 53.19401500003096,
+        "ms": 53.00364099997523,
         "injected": [
           "off_by_one",
           "none"
@@ -1874,7 +1874,7 @@
         "ok": true,
         "attempts": 3,
         "tool_calls": 15,
-        "ms": 110.04930699999704,
+        "ms": 107.23739700000579,
         "injected": [
           "radius_for_diameter",
           "radius_for_diameter",
@@ -1887,7 +1887,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 6,
-        "ms": 50.11008799999672,
+        "ms": 53.86497500001042,
         "injected": [
           "none"
         ]
@@ -1898,7 +1898,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 18.59539100001939,
+        "ms": 17.82780600001388,
         "injected": [
           "none"
         ]
@@ -1909,7 +1909,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 38.45163600004753,
+        "ms": 40.19201599999178,
         "injected": [
           "none"
         ]
@@ -1920,7 +1920,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 10,
-        "ms": 65.71818300000132,
+        "ms": 84.78052100002742,
         "injected": [
           "unit_x10",
           "none"
@@ -1932,7 +1932,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 15.490967000005185,
+        "ms": 19.661077000023397,
         "injected": [
           "none"
         ]
@@ -1943,7 +1943,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 8.451688000036484,
+        "ms": 8.934307000004083,
         "injected": [
           "none"
         ]
@@ -1954,7 +1954,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 17.278689000022496,
+        "ms": 19.848750999983622,
         "injected": [
           "none"
         ]
@@ -1965,7 +1965,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 10,
-        "ms": 62.286932000006345,
+        "ms": 78.9333010000064,
         "injected": [
           "unit_x10",
           "none"
@@ -1977,7 +1977,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 34.91306400002259,
+        "ms": 37.15689000000566,
         "injected": [
           "none"
         ]
@@ -1988,7 +1988,7 @@
         "ok": false,
         "attempts": 3,
         "tool_calls": 15,
-        "ms": 90.18132799997147,
+        "ms": 111.80832999997392,
         "injected": [
           "swap_axes",
           "off_by_one",
@@ -2001,7 +2001,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 30.83820099999457,
+        "ms": 33.1084040000178,
         "injected": [
           "none"
         ]
@@ -2012,7 +2012,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 46.84576699997933,
+        "ms": 53.71433799996339,
         "injected": [
           "none"
         ]
@@ -2023,7 +2023,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 42.32973199998469,
+        "ms": 44.31934899997714,
         "injected": [
           "none"
         ]
@@ -2034,7 +2034,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 8,
-        "ms": 45.66832199998316,
+        "ms": 43.84070899999415,
         "injected": [
           "swap_axes",
           "none"
@@ -2046,7 +2046,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 10.366085999976349,
+        "ms": 8.950690000006034,
         "injected": [
           "none"
         ]
@@ -2057,7 +2057,7 @@
         "ok": false,
         "attempts": 3,
         "tool_calls": 12,
-        "ms": 59.60471199995254,
+        "ms": 58.38455299999623,
         "injected": [
           "off_by_one",
           "radius_for_diameter",
@@ -2070,7 +2070,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 8,
-        "ms": 37.42189199999757,
+        "ms": 39.52451400004975,
         "injected": [
           "hole_outside",
           "none"
@@ -2082,7 +2082,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 54.192850000049475,
+        "ms": 47.25051100001565,
         "injected": [
           "none"
         ]
@@ -2093,7 +2093,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 18.763368000008995,
+        "ms": 19.069440999999188,
         "injected": [
           "none"
         ]
@@ -2104,7 +2104,7 @@
         "ok": true,
         "attempts": 3,
         "tool_calls": 14,
-        "ms": 103.93887800000812,
+        "ms": 108.85530899997775,
         "injected": [
           "off_by_one",
           "drop_holes",
@@ -2117,7 +2117,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 6,
-        "ms": 60.81454799999619,
+        "ms": 57.35634699999537,
         "injected": [
           "none"
         ]
@@ -2128,7 +2128,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 18.61813200002871,
+        "ms": 20.433830000001763,
         "injected": [
           "none"
         ]
@@ -2139,7 +2139,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 52.806126000007225,
+        "ms": 48.99672499999497,
         "injected": [
           "none"
         ]
@@ -2150,7 +2150,7 @@
         "ok": true,
         "attempts": 3,
         "tool_calls": 15,
-        "ms": 92.98519899999746,
+        "ms": 97.14260199996261,
         "injected": [
           "hole_outside",
           "radius_for_diameter",
@@ -2163,7 +2163,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 16.521978000014315,
+        "ms": 21.47061499999836,
         "injected": [
           "none"
         ]
@@ -2174,7 +2174,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 8.62316899997495,
+        "ms": 13.084963000039807,
         "injected": [
           "none"
         ]
@@ -2185,7 +2185,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 15.986467000004723,
+        "ms": 21.48846099998991,
         "injected": [
           "none"
         ]
@@ -2196,7 +2196,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 27.984705000051235,
+        "ms": 36.77079499999536,
         "injected": [
           "none"
         ]
@@ -2207,7 +2207,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 8,
-        "ms": 58.916872999986936,
+        "ms": 69.73630600003844,
         "injected": [
           "swap_axes",
           "none"
@@ -2219,7 +2219,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 35.845003000019915,
+        "ms": 43.71738400004688,
         "injected": [
           "none"
         ]
@@ -2230,7 +2230,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 10,
-        "ms": 59.797161999995296,
+        "ms": 62.54868199999919,
         "injected": [
           "radius_for_diameter",
           "none"
@@ -2242,7 +2242,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 9,
-        "ms": 62.081973000033486,
+        "ms": 81.81152199995267,
         "injected": [
           "drop_holes",
           "none"
@@ -2254,7 +2254,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 10,
-        "ms": 73.46564100004116,
+        "ms": 71.66789000001472,
         "injected": [
           "swap_axes",
           "none"
@@ -2266,7 +2266,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 26.6388480000046,
+        "ms": 29.208687999982885,
         "injected": [
           "none"
         ]
@@ -2277,7 +2277,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 9.252130999982455,
+        "ms": 11.636737999992874,
         "injected": [
           "none"
         ]
@@ -2288,7 +2288,7 @@
         "ok": true,
         "attempts": 3,
         "tool_calls": 12,
-        "ms": 55.39372800001274,
+        "ms": 58.797340000012355,
         "injected": [
           "swap_axes",
           "swap_axes",
@@ -2301,7 +2301,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 7,
-        "ms": 32.5475919999576,
+        "ms": 29.11916799996561,
         "injected": [
           "drop_holes",
           "none"
@@ -2313,7 +2313,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 50.29926700001397,
+        "ms": 47.22293800000443,
         "injected": [
           "none"
         ]
@@ -2324,7 +2324,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 23.666937000029975,
+        "ms": 26.933829999961745,
         "injected": [
           "none"
         ]
@@ -2335,7 +2335,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 40.872236999973666,
+        "ms": 47.68101199999819,
         "injected": [
           "none"
         ]
@@ -2346,7 +2346,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 6,
-        "ms": 56.20678000002499,
+        "ms": 70.52815899999132,
         "injected": [
           "none"
         ]
@@ -2357,7 +2357,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 16.82447799998954,
+        "ms": 26.75146999996514,
         "injected": [
           "none"
         ]
@@ -2368,7 +2368,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 36.67054999999664,
+        "ms": 55.52597600001263,
         "injected": [
           "none"
         ]
@@ -2379,7 +2379,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 10,
-        "ms": 79.77026200001092,
+        "ms": 93.73634399997854,
         "injected": [
           "swap_axes",
           "none"
@@ -2391,7 +2391,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 8,
-        "ms": 36.84386400004769,
+        "ms": 48.29804800004922,
         "injected": [
           "unit_x10",
           "off_by_one"
@@ -2403,7 +2403,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 3,
-        "ms": 8.532451000007768,
+        "ms": 12.66906200004314,
         "injected": [
           "none"
         ]
@@ -2414,7 +2414,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 21.946387000014056,
+        "ms": 25.40898200004449,
         "injected": [
           "none"
         ]
@@ -2425,7 +2425,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 5,
-        "ms": 35.285517000033906,
+        "ms": 33.987595999974474,
         "injected": [
           "none"
         ]
@@ -2436,7 +2436,7 @@
         "ok": true,
         "attempts": 1,
         "tool_calls": 4,
-        "ms": 33.41938900001651,
+        "ms": 36.22435200003338,
         "injected": [
           "none"
         ]
@@ -2447,7 +2447,7 @@
         "ok": false,
         "attempts": 3,
         "tool_calls": 15,
-        "ms": 114.60977100000491,
+        "ms": 95.99962099997583,
         "injected": [
           "hole_outside",
           "swap_axes",
@@ -2460,7 +2460,7 @@
         "ok": true,
         "attempts": 2,
         "tool_calls": 10,
-        "ms": 58.26552299998866,
+        "ms": 58.26833600002601,
         "injected": [
           "unit_x10",
           "none"
@@ -2472,7 +2472,7 @@
         "ok": false,
         "attempts": 3,
         "tool_calls": 14,
-        "ms": 117.86473300003308,
+        "ms": 125.43128100003287,
         "injected": [
           "swap_axes",
           "swap_axes",

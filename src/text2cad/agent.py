@@ -107,6 +107,15 @@ class CadAgent:
     async def give_up(self, state: AgentState) -> AgentState:
         return {"status": "failed", "output_path": None}
 
+    async def reject(self, state: AgentState) -> AgentState:
+        # Refusing an out-of-scope request is better than returning a part that only looks right.
+        return {"status": "rejected", "output_path": None, "attempts_log": [],
+                "trace": state.get("trace", []) + [{"node": "reject", "reason": state["intent"].unsupported_reason}]}
+
+    @staticmethod
+    def _route_intent(state: AgentState) -> str:
+        return "plan" if state["intent"].supported else "reject"
+
     def _route(self, state: AgentState) -> str:
         if state["report"].passed:
             return "export"
@@ -114,16 +123,17 @@ class CadAgent:
 
     def _build(self):
         g = StateGraph(AgentState)
-        for name in ("understand", "plan", "execute", "export", "give_up"):
+        for name in ("understand", "plan", "execute", "export", "give_up", "reject"):
             g.add_node(name, getattr(self, name))
         g.add_node("verify", self.check)
         g.set_entry_point("understand")
-        g.add_edge("understand", "plan")
+        g.add_conditional_edges("understand", self._route_intent, {"plan": "plan", "reject": "reject"})
         g.add_edge("plan", "execute")
         g.add_edge("execute", "verify")
         g.add_conditional_edges("verify", self._route, {"export": "export", "plan": "plan", "give_up": "give_up"})
         g.add_edge("export", END)
         g.add_edge("give_up", END)
+        g.add_edge("reject", END)
         return g.compile()
 
     async def run(self, request: str) -> AgentState:

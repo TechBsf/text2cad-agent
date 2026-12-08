@@ -1,6 +1,6 @@
 """Planners: turn a request into a DesignIntent, then a DesignIntent into a CadPlan.
 
-* LLMPlanner     - any LangChain chat model with structured output (Claude, GPT, Mistral...)
+* LLMPlanner     - any LangChain chat model with structured output (Mistral, GPT, Claude...)
 * RulePlanner    - deterministic offline parser (FR/EN), used for CI and as a baseline
 * NoisyPlanner   - wraps another planner and injects realistic LLM mistakes, to measure
                    how much the verify / self-correct loop recovers
@@ -26,7 +26,9 @@ class Planner(Protocol):
 # ---------------------------------------------------------------------------
 UNDERSTAND_PROMPT = """You are a mechanical design engineer. Extract the design intent of the part
 described by the user. Units are millimetres (convert cm to mm). Only report what the user asked for:
-do not invent features. A 'box' is any plate, block or bracket; a 'cylinder' is any disc, flange or washer."""
+do not invent features. A 'box' is any rectangular plate, block or flat bracket; a 'cylinder' is any disc, flange or washer.
+If the part needs a shape or a feature the tools cannot build (L or angle bracket, hexagon, thread, counterbore,
+countersink, slot, pocket...), set supported=false and explain why in unsupported_reason."""
 
 PLAN_PROMPT = """You are a CAD agent. Produce the ordered list of CAD tool calls that builds the part.
 Coordinate system: the part is centred on the origin, Z is the thickness/height axis, holes are drilled
@@ -58,6 +60,9 @@ def make_llm(provider: str, model: str | None = None):
     if provider == "anthropic":
         from langchain_anthropic import ChatAnthropic
         return ChatAnthropic(model=model or "claude-sonnet-5-5", temperature=0)
+    if provider == "mistral":
+        from langchain_mistralai import ChatMistralAI  # optional dependency
+        return ChatMistralAI(model=model or "mistral-large-latest", temperature=0)
     if provider == "openai":
         from langchain_openai import ChatOpenAI  # optional dependency
         return ChatOpenAI(model=model or "gpt-4o-mini", temperature=0)
@@ -128,7 +133,15 @@ class RulePlanner:
         return DesignIntent(name="prismatic part", base="box", length=f(dims.group(1)),
                             width=f(dims.group(2)), height=f(dims.group(3)), **common)
 
+    # Layouts tried after the verifier reports a layout problem: (edge margin scale, bolt-circle ratio)
+    RELAYOUTS = ((0.6, 0.75), (0.45, 0.55))
+
     def plan(self, intent: DesignIntent, feedback: str | None = None, attempt: int = 0) -> CadPlan:
+        # Holes too close to a wall or merging into each other show up as wall_thickness or volume failures:
+        # move the holes instead of re-sending the same plan.
+        if feedback and ("wall_thickness" in feedback or "volume" in feedback) and attempt >= 1:
+            margin, bc = self.RELAYOUTS[min(attempt, len(self.RELAYOUTS)) - 1]
+            return plan_from_intent(intent, margin=margin, bolt_circle=bc)
         return plan_from_intent(intent)
 
 

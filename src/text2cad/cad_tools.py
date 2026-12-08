@@ -48,13 +48,20 @@ def measure(part: cq.Workplane) -> dict:
     bb = solid.BoundingBox()
     # A cylindrical hole shows up as circular edges; count them by radius.
     radii = Counter()
+    closed = set()
     for e in part.edges().vals():
         if e.geomType() == "CIRCLE":
             radii[round(e.radius(), 3)] += 1
+            if e.IsClosed():  # full circles: holes and cylinder outlines (fillet arcs are open)
+                c = e.arcCenter()
+                closed.add((round(e.radius(), 3), round(c.x, 3), round(c.y, 3)))
     return {
         "valid": bool(solid.isValid()),
         "n_solids": len(part.solids().vals()),
         "bbox": [round(bb.xlen, 4), round(bb.ylen, 4), round(bb.zlen, 4)],
+        "bbox_min": [round(bb.xmin, 4), round(bb.ymin, 4), round(bb.zmin, 4)],
+        # (radius, x, y) of every full circle, one entry per centre and radius
+        "circles": [list(c) for c in sorted(closed)],
         "volume": round(solid.Volume(), 4),
         "circle_edges_by_radius": {str(k): v for k, v in sorted(radii.items())},
     }

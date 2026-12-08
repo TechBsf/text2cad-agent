@@ -16,12 +16,16 @@ jobs:
       - name: Install
         run: pip install -e ".[dev]"
       - name: Lint
-        run: ruff check src tests eval
+        run: ruff check src tests eval bench docs
       - name: Tests
         run: pytest -q
       - name: Evaluation (offline planner + fault injection)
         run: python eval/run_eval.py --seeds 5 --p 0.4
+      - name: Benchmark (50 tasks, reference specs)
+        run: python bench/run_bench.py --seeds 3
       - uses: actions/upload-artifact@v4
         with:
           name: eval-results
-          path: eval/results/
+          path: |
+            eval/results/
+            bench/results/

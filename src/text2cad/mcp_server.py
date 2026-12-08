@@ -1,7 +1,7 @@
 """MCP server exposing the CAD kernel as tools.
 
 The agent never imports CadQuery directly: it only sees these tools, exactly
-as an external client (Claude Desktop, an IDE, another agent) would.
+as an external client (a desktop assistant, an IDE, another agent) would.
 Run it standalone with:  python -m text2cad.mcp_server
 """
 from __future__ import annotations

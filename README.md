@@ -9,7 +9,8 @@
   <img src="https://img.shields.io/badge/MCP-tool%20server-6E56CF?logo=modelcontextprotocol&logoColor=white" alt="MCP">
   <img src="https://img.shields.io/badge/CadQuery-OpenCascade-F59E0B?logo=freecad&logoColor=white" alt="CadQuery">
   <img src="https://img.shields.io/badge/Pydantic-structured%20outputs-E92063?logo=pydantic&logoColor=white" alt="Pydantic">
-  <img src="https://img.shields.io/badge/tests-18%20passed-2EA44F?logo=pytest&logoColor=white" alt="Tests">
+  <img src="https://img.shields.io/badge/benchmark-50%20CAD%20tasks-13274F" alt="Benchmark: 50 CAD tasks">
+  <img src="https://img.shields.io/badge/tests-22%20passed-2EA44F?logo=pytest&logoColor=white" alt="Tests">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license"></a>
 </p>
 
@@ -20,8 +21,13 @@ The CAD kernel (CadQuery / OpenCascade) is exposed to the agent as an **MCP serv
 **independent geometric verifier**. When a check fails, the agent **re-plans from the verifier's feedback** until the part matches the request.
 
 ```text
-"Plaque de fixation 120x80x10 mm avec 4 trous de 8 mm et des congés de 5 mm"  ->  plate.step  (4/4 checks passed, 1 attempt)
+"Plaque de fixation 120x80x10 mm avec 4 trous de 8 mm et des congés de 5 mm"  ->  plate.step  (all checks passed, 1 attempt)
 ```
+
+<p align="center"><img src="docs/demo.gif" width="880" alt="Agent run: the first plan puts the bolt holes 0.5 mm from the bore, the verifier rejects it, the agent moves the holes and the part passes"></p>
+
+<p align="center"><sub>Real run (<code>python docs/make_demo_gif.py</code>): the first plan drills the right holes at the right size, but 0.5 mm from the
+bore. Counting features would accept it; the wall-thickness check does not. The agent re-plans from the feedback and the part passes.</sub></p>
 
 | Mounting plate | Flange | Bracket (fillets + chamfers) |
 |---|---|---|
@@ -38,12 +44,15 @@ architecture that stays **reliable, controllable and measurable** in spite of th
 1. **Structured outputs everywhere**: the LLM never writes free text that is executed. It returns a validated `DesignIntent`,
    then a validated `CadPlan` (Pydantic), i.e. a typed sequence of tool calls.
 2. **Tools behind a protocol**: the CAD operations live in an MCP server (`create_box`, `add_holes`, `fillet_edges`, `measure`,
-   `export_part`...). The same server can be used by Claude Desktop, an IDE or another agent.
-3. **Verify, don't trust**: the verifier compares the *measured geometry* (bounding box, volume, holes, fillets, solid validity)
-   with the *intent*, never with the plan. It cannot be fooled by a plan that is consistent with itself but wrong.
+   `export_part`...). The same server can be used by any MCP client: a desktop assistant, an IDE or another agent.
+3. **Verify, don't trust**: the verifier compares the *measured geometry* (bounding box, volume, holes, fillets, solid validity,
+   wall thickness around every hole) with the *intent*, never with the plan. It cannot be fooled by a plan that is consistent
+   with itself but wrong.
 4. **Self-correction loop with memory**: failed checks are turned into feedback for the planner; every attempt is kept in the
    graph state and in the trace.
-5. **Observability**: each node logs its latency, attempt number and number of MCP tool calls.
+5. **Know when to refuse**: if the request needs a shape or a feature the tools cannot build (L-bracket, hexagon, counterbore...),
+   the intent is marked `supported=false` and the agent stops instead of returning a part that only looks right.
+6. **Observability**: each node logs its latency, attempt number and number of MCP tool calls.
 
 ## Architecture
 
@@ -56,6 +65,7 @@ flowchart LR
     V -- all checks pass --> X[export STEP/STL/SVG]
     V -- failed checks as feedback --> P
     V -- max attempts reached --> F[give up + report]
+    U -- unsupported shape/feature --> RJ[reject]
     subgraph MCP server
       T1[create_box / create_cylinder]
       T2[add_holes / fillet_edges / chamfer_edges]
@@ -72,19 +82,21 @@ flowchart LR
 | `src/text2cad/verifier.py` | Independent checks of the part against the intent |
 | `src/text2cad/planners.py` | `LLMPlanner` (any LangChain chat model), `RulePlanner` (offline baseline), `NoisyPlanner` (fault injection) |
 | `src/text2cad/schema.py` | Pydantic contracts: `DesignIntent`, `CadPlan`, `VerificationReport` |
-| `eval/` | 20 FR/EN prompts and the evaluation harness |
+| `src/text2cad/scoring.py` | Scoring against a reference spec, verifiable reward, intent diff, reference solver |
+| `bench/` | **text2cad-bench**: 50 tasks with reference specs, runner, failure analysis, training-data generator |
+| `eval/` | 20 FR/EN prompts and the fault-injection harness |
 
 ## Quickstart
 
 ```bash
-pip install -e ".[dev,anthropic]"
+pip install -e ".[dev,mistral]"
 
 # offline, deterministic planner (no API key needed)
 text2cad "Bride de diamètre 120 mm, épaisseur 15 mm, alésage central de 50 mm et 6 trous de 10 mm" -o out/flange.step
 
 # LLM planner (structured outputs + self-correction)
-export ANTHROPIC_API_KEY=...
-text2cad "Cover plate 110 x 70 x 4 mm with 4 holes of 4.5 mm and 6 mm fillets" --provider anthropic -o out/cover.stl
+export MISTRAL_API_KEY=...
+text2cad "Cover plate 110 x 70 x 4 mm with 4 holes of 4.5 mm and 6 mm fillets" --provider mistral -o out/cover.stl
 
 # run the CAD tools as a separate MCP process (stdio)
 text2cad "Bloc 60x40x30 mm" --stdio
@@ -98,7 +110,89 @@ The command prints the extracted intent, each attempt, every check and the execu
 { "mcpServers": { "text2cad": { "command": "python", "args": ["-m", "text2cad.mcp_server"] } } }
 ```
 
-## Evaluation
+## Benchmark: text2cad-bench (50 tasks)
+
+The agent's own verifier answers *"is this part what I understood?"*. A benchmark has to answer *"is this part what was
+asked?"*. [`bench/tasks.jsonl`](bench/tasks.jsonl) holds 50 French and English requests, each with a hand-written reference
+spec, and every part is measured against that spec, not against the intent the agent extracted.
+
+| Tier | Tasks | What it tests |
+|---|---|---|
+| basic | 15 | one feature, plain wording |
+| standard | 20 | cm units, blind holes, bolt circles, two hole sizes, fillets + chamfers, decimal comma |
+| hard | 12 | wording that breaks naive reading (radius instead of diameter, inches, "120 by 80", "Ø8", "M8 (perçage 8,5)", "twelve"), and holes that do not fit with the default layout |
+| out of scope | 3 | L-bracket, hex nut, counterbore: the right answer is to refuse |
+
+**What "correct" means.** A part passes only if it is a single valid solid and every reference check passes: bounding box (0.5 %),
+number of holes per diameter, through or blind (volume), vertical fillets, chamfers, and **at least 1 mm of material between
+every hole and the outer wall or another hole**. The last check is what separates a plausible part from a usable one: the right
+number of holes of the right size can still break through a wall. Every in-scope task is proven solvable by a reference solver
+(`tests/test_scoring.py`).
+
+**Outcomes.** `pass`, `correct_reject`, `flagged_fail` (the agent failed and said so), and the two expensive ones:
+`silent_fail` (a wrong part returned as a success) and `false_accept` (a part returned for an unsupported request). Each failure
+is traced to a cause: *understanding* (the extracted intent differs from the reference, field by field), *planning* (right intent,
+no valid plan) or *execution* (a CAD tool error). Partial credit (share of reference checks passed) is reported as a reward in [0, 1].
+
+```bash
+python bench/run_bench.py                                            # offline configurations, run in CI
+python bench/run_bench.py --no-offline --llm mistral:mistral-large-latest --llm mistral:mistral-small-latest
+```
+
+Offline results (reproduced in CI, [`bench/results/results.md`](bench/results/results.md)):
+
+| Configuration | Runs | Solved | Accepted on 1st attempt | Silent failures | Flagged failures | Mean reward | basic | standard | hard | out of scope |
+|---|---|---|---|---|---|---|---|---|---|---|
+| rule-based parser + verify/self-correct | 50 | 78% | 72% | 14% | 8% | 0.84 | 100% | 100% | 25% | 33% |
+| rule-based + injected faults (p=0.4), 1 attempt | 150 | 43% | 41% | 9% | 48% | 0.70 | 58% | 53% | 8% | 33% |
+| rule-based + injected faults (p=0.4) + verify/self-correct | 150 | 70% | 41% | 13% | 17% | 0.81 | 93% | 90% | 17% | 33% |
+
+LLM planners are run with the same command, or from the **Benchmark LLM planners** workflow (manual trigger, API keys as
+repository secrets). Their rows will be added here once run; no LLM number in this README is estimated.
+
+### Failure analysis (rule-based planner)
+
+| Task | Request | Outcome | Cause |
+|---|---|---|---|
+| h02 | Plate 4 x 3 x 0.25 in with four 0.25 in holes | silent fail | inches read as mm, holes missed |
+| h07 | Twelve 5 mm holes on a 200 x 100 x 6 mm plate | silent fail | "twelve" not read: plate built without holes |
+| h08 | Bloc 70x70x30 mm percé de 4 trous de 8 mm sur 10 mm de profondeur | silent fail | blind holes built as through holes |
+| h09 | ... corners rounded with a 5 mm radius | silent fail | fillet missed |
+| h10 | Plaque ..., 4 trous M8 (perçage 8,5 mm) | silent fail | thread designation: holes missed |
+| h01, h03, h04, h11 | "rayon 40", "120 by 80 mm", "12 cm sur 8 cm", "OD 90" | flagged fail | request not read: the agent stops |
+| o01, o03 | L-bracket, counterbore | false accept | built as a plain box / plate |
+| h05, h06 | 4 x Ø12 on a 40 mm plate, 6 x Ø8 around a Ø30 bore | **pass after re-plan** | first layout fails `volume` / `wall_thickness`, holes moved on attempt 2 |
+
+What this shows:
+
+1. **Every silent failure is an understanding error.** The self-check passes because the part matches what the agent
+   understood. Self-verification catches planning and execution errors, not a misread request. This is why the benchmark
+   (and any reward used for training) is computed against reference specs, and why intent extraction is the part an LLM must be
+   evaluated on, field by field.
+2. **Self-correction fixes planning errors, not understanding errors.** Under injected planner faults the loop lifts the solve rate
+   from 43 % to 70 % (basic 58 % → 93 %, standard 53 % → 90 %), but silent failures do not go down (9 % → 13 %): retrying turns some
+   failed runs on misread requests into confident wrong parts.
+3. **Feedback has to be specific to be usable.** `wall_thickness` names the two features that are too close, so the planner can move
+   the holes instead of re-sending the same plan (h05, h06).
+4. **Refusing is a capability.** Without the `supported` flag, out-of-scope requests come back as wrong parts. Whether an LLM planner
+   sets it correctly is measured by the out-of-scope tier.
+
+## From verifier to training data
+
+The verifier is also a source of training signal. [`bench/make_training_data.py`](bench/make_training_data.py) samples reference
+specs, writes the request with FR/EN templates, finds a plan that passes every check, then corrupts it with the errors LLM planners
+make and scores each version:
+
+* `sft.jsonl`: request → intent → verified plan, plus **repair trajectories** (failed plan, verifier feedback → fixed plan)
+* `preferences.jsonl`: chosen (verified) vs rejected (corrupted) plan, with both rewards and the verifier feedback, for DPO or a reward model
+* `rewards.jsonl`: every executed plan with its verifiable reward in [0, 1], for RL with verifiable rewards
+
+Only plans that passed the reference checks are used as targets, and benchmark requests are excluded, so nothing leaks into the
+evaluation. Sample: 50 specs → 99 SFT examples, 99 preference pairs, 150 scored plans ([`data/sample/`](data/sample/)). Mean reward of
+the corrupted plans by error type: unit ×10 0.61, radius for diameter 0.63, dropped feature 0.60, off-by-one 0.68, swapped axes 0.59,
+hole outside 0.71: partial credit separates "almost right" from "nothing right", which a pass/fail signal does not.
+
+## Fault-injection evaluation
 
 `python eval/run_eval.py` runs the 20 prompts of `eval/prompts.jsonl` (plates, blocks, flanges, washers, spacers; through and
 blind holes, bolt circles, fillets, chamfers, cm/mm units, French and English).
@@ -119,13 +213,12 @@ with probability *p* = 0.4 per plan, over 5 seeds. The verifier is never told wh
   part is geometrically correct.
 * Remaining failures are runs where three consecutive plans were corrupted (0.4^3 ≈ 6 %, matching the measured 6 %).
 
-Add `--provider anthropic` (or `openai`) to evaluate a real LLM planner on the same prompts; the numbers above do not include an
-LLM run, since they are reproduced in CI without an API key.
+These numbers are reproduced in CI without an API key; `--provider mistral` (or `openai`, `anthropic`) evaluates a real LLM planner.
 
 ## Tests
 
 ```bash
-pytest -q   # 18 tests: CAD layer, MCP server, parser, agent graph, self-correction from verifier feedback
+pytest -q   # 22 tests: CAD layer, MCP server, parser, agent graph, self-correction, refusal, benchmark solvability, scoring
 ```
 
 ## Limits and next steps
@@ -134,6 +227,8 @@ pytest -q   # 18 tests: CAD layer, MCP server, parser, agent graph, self-correct
 * Multimodal input (a sketch or a photo as an extra modality) and style / company design-rule constraints.
 * Multi-agent split: a design-rules agent and a manufacturability agent reviewing the plan before execution.
 * LLM-as-a-judge only for what geometry cannot check (naming, intent ambiguity); geometry stays checked by code.
+* Benchmark: hole positions (bolt-circle diameter, pitch), tolerances and fits as first-class reference fields; more phrasing
+  variants per task to measure robustness, not only accuracy.
 
 ## License
 

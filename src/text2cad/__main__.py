@@ -25,7 +25,7 @@ async def _main(args) -> int:
         "output": state.get("output_path"),
         "intent": state["intent"].model_dump(exclude_none=True),
         "attempts": state["attempts_log"],
-        "checks": [c.model_dump() for c in state["report"].checks],
+        "checks": [c.model_dump() for c in state["report"].checks] if "report" in state else [],
         "trace": state["trace"],
     }, indent=2, ensure_ascii=False))
     return 0 if state["status"] == "success" else 1
@@ -35,7 +35,7 @@ def main() -> None:
     p = argparse.ArgumentParser(prog="text2cad")
     p.add_argument("request")
     p.add_argument("-o", "--output", default="out/part.step", help=".step, .stl or .svg")
-    p.add_argument("--provider", default="rules", choices=["rules", "anthropic", "openai"])
+    p.add_argument("--provider", default="rules", choices=["rules", "mistral", "anthropic", "openai"])
     p.add_argument("--model", default=None)
     p.add_argument("--max-attempts", type=int, default=3)
     p.add_argument("--stdio", action="store_true", help="run the CAD MCP server as a separate process")

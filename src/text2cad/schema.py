@@ -36,6 +36,8 @@ class DesignIntent(BaseModel):
     holes: list[HoleRequirement] = Field(default_factory=list)
     fillet_radius: PositiveFloat | None = Field(default=None, description="Radius of vertical-edge fillets (mm)")
     chamfer: PositiveFloat | None = Field(default=None, description="Size of top-edge chamfers (mm)")
+    supported: bool = Field(default=True, description="False if the part needs a shape or feature the CAD tools cannot build")
+    unsupported_reason: str | None = Field(default=None, description="Why the request cannot be built with the available tools")
 
     def expected_bbox(self) -> tuple[float, float, float]:
         if self.base == "box":
