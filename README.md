@@ -24,6 +24,20 @@ The CAD kernel (CadQuery / OpenCascade) is exposed to the agent as an **MCP serv
 "Plaque de fixation 120x80x10 mm avec 4 trous de 8 mm et des congés de 5 mm"  ->  plate.step  (all checks passed, 1 attempt)
 ```
 
+## At a glance
+
+| | |
+|---|---|
+| **Result** | Under injected planner faults (p = 0.4), the verify / self-correct loop lifts success from **56 % to 94 %** on 20 prompts, and the solve rate from **43 % to 70 %** on **text2cad-bench** (50 tasks scored against hand-written reference specs). Reproduced in CI, no API key needed. |
+| **Try it** | `pip install -e ".[dev]"` then `text2cad "Plaque 120x80x10 mm avec 4 trous de 8 mm" -o plate.step`, or open the [3D gallery](https://huggingface.co/spaces/TechBsf/text2cad-agent) |
+| **Stack** | LangGraph, Model Context Protocol (MCP), Pydantic structured outputs, CadQuery / OpenCascade, pytest, GitHub Actions |
+
+**What it shows**
+
+- **Agent design**: typed plans instead of executed free text, tools behind an MCP server usable by any client, explicit refusal of out-of-scope requests.
+- **Guardrails**: an independent verifier checks the measured geometry against the request, and its feedback drives the re-plan.
+- **Evaluation**: a benchmark with reference specs, failure analysis by cause (understanding / planning / execution), and verifiable rewards exported as SFT, preference and RL data.
+
 <p align="center"><img src="docs/demo.gif" width="880" alt="Agent run: the first plan puts the bolt holes 0.5 mm from the bore, the verifier rejects it, the agent moves the holes and the part passes"></p>
 
 <p align="center"><sub>Real run (<code>python docs/make_demo_gif.py</code>): the first plan drills the right holes at the right size, but 0.5 mm from the
