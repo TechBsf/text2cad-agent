@@ -1,0 +1,40 @@
+name: Deploy live demo to Hugging Face
+
+# Publishes demo/ + src/ to the Space TechBsf/text2cad-demo (created on first run).
+# Needs the repository secret HF_TOKEN (Hugging Face token with write access).
+
+on:
+  push:
+    branches: [main]
+    paths: ["demo/**", "src/**", ".github/workflows/hf-demo.yml"]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Skip when the HF_TOKEN secret is missing
+        if: env.HF_TOKEN == ''
+        run: echo "::warning::HF_TOKEN secret not set, demo not deployed"
+      - uses: actions/setup-python@v5
+        if: env.HF_TOKEN != ''
+        with:
+          python-version: "3.12"
+      - name: Upload to the Space
+        if: env.HF_TOKEN != ''
+        run: |
+          pip install -q "huggingface_hub>=0.30"
+          mkdir -p bundle && cp -r demo/. bundle/ && cp -r src bundle/src
+          python - <<'PY'
+          from huggingface_hub import HfApi
+          api = HfApi()
+          repo = "TechBsf/text2cad-demo"
+          api.create_repo(repo, repo_type="space", space_sdk="gradio", exist_ok=True)
+          api.upload_folder(folder_path="bundle", repo_id=repo, repo_type="space",
+                            commit_message="Deploy from GitHub " + __import__("os").environ["GITHUB_SHA"][:7],
+                            ignore_patterns=["**/__pycache__/**", "*.pyc"])
+          print("https://huggingface.co/spaces/" + repo)
+          PY

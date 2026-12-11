@@ -16,7 +16,7 @@ jobs:
       - name: Install
         run: pip install -e ".[dev]"
       - name: Lint
-        run: ruff check src tests eval bench docs
+        run: ruff check src tests eval bench docs demo
       - name: Tests
         run: pytest -q
       - name: Evaluation (offline planner + fault injection)
